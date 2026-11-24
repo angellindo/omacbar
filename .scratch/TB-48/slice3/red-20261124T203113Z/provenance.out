@@ -1,0 +1,6 @@
+  compiled tb-app from /home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-app
+  compiled tb-config from /home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-config
+executables ran: 2; dep-info files checked: 19
+  ran /tmp/tb48t/debug/deps/configurator_factory_reset-5e6b788c1050ec7e
+  ran /tmp/tb48t/debug/deps/recover_terminal_validation-3a56471a70a3b8b6
+provenance: every executable and every source it was built from is this checkout's

@@ -1,0 +1,18 @@
+slice 3 · seal sha256:70e1d531fdd4… · head 5889053d · run 1 under this seal
+  QA-01: RED_BEHAVIOR
+  QA-02: RED_BEHAVIOR
+  QA-03: RED_BEHAVIOR
+  QA-04: RED_BEHAVIOR
+  QA-05: RED_BEHAVIOR
+  QA-06: RED_BEHAVIOR
+  QA-07: RED_BEHAVIOR
+  QA-08: RED_BEHAVIOR
+  QA-09: RED_BEHAVIOR
+  QA-10: RED_BEHAVIOR
+  QA-11: RED_BEHAVIOR
+  QA-12: RED_BEHAVIOR
+  QA-13: GREEN
+  recover-graph: GREEN
+  seen_red: QA-01, QA-02, QA-03, QA-04, QA-05, QA-06, QA-07, QA-08, QA-09, QA-10, QA-11, QA-12
+  never_red: (none)
+  log: .scratch/TB-48/gate/2026-11-24T203119Z-slice-3
