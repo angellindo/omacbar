@@ -1,0 +1,7 @@
+python3 -B -m unittest discover -s scripts/tests -p test_state_isolation_*.py
+
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 2.842s
+
+OK

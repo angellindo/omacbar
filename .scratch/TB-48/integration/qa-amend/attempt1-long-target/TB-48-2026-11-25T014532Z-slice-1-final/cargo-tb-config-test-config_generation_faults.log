@@ -1,0 +1,18 @@
+cargo test -p tb-config --locked --test config_generation_faults -- --exact edited_generation_data_is_reported_damaged_and_never_reused a_garbled_manifest_is_never_verified_and_never_reused generation_data_swapped_for_a_symlink_is_damaged_even_with_the_same_bytes a_half_built_temp_generation_is_ignored_and_kept_while_saves_go_on a_complete_generation_whose_save_never_renamed_stays_and_the_next_save_succeeds a_stale_config_temp_from_an_interrupted_save_is_kept_and_skipped simultaneous_writers_through_one_store_get_unique_ids_and_listings_never_see_half_a_generation two_editors_saving_one_version_keep_exactly_one_generation_of_it
+
+
+running 8 tests
+test a_complete_generation_whose_save_never_renamed_stays_and_the_next_save_succeeds ... ok
+test a_garbled_manifest_is_never_verified_and_never_reused ... ok
+test a_half_built_temp_generation_is_ignored_and_kept_while_saves_go_on ... ok
+test a_stale_config_temp_from_an_interrupted_save_is_kept_and_skipped ... ok
+test edited_generation_data_is_reported_damaged_and_never_reused ... ok
+test generation_data_swapped_for_a_symlink_is_damaged_even_with_the_same_bytes ... ok
+test simultaneous_writers_through_one_store_get_unique_ids_and_listings_never_see_half_a_generation ... ok
+test two_editors_saving_one_version_keep_exactly_one_generation_of_it ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.34s
+
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.21s
+     Running tests/config_generation_faults.rs (target/debug/deps/config_generation_faults-b0afbad100076d23)

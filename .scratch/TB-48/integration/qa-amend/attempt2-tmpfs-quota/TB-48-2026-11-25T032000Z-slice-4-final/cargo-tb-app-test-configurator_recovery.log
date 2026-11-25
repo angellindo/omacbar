@@ -1,0 +1,115 @@
+cargo test -p tb-app --locked --test configurator_recovery -- --exact the_backups_location_is_shown_as_readable_text the_newest_five_generations_are_listed_newest_first_and_the_rest_point_to_the_terminal five_generations_are_all_listed_and_nothing_more_is_claimed restoring_a_chosen_generation_brings_back_its_exact_bytes_and_mode_and_keeps_the_replaced_file a_restore_is_listed_and_undone_after_the_configurator_reopens a_factory_reset_generation_is_labelled_and_restores_the_personal_file restore_is_refused_while_there_are_unsaved_changes_or_a_pending_reset a_restore_over_a_file_changed_on_disk_keeps_the_newer_file_and_shows_it a_restore_after_the_file_was_removed_writes_nothing_and_says_so damaged_and_absent_generations_are_shown_with_why_and_never_restored restoring_a_file_that_does_not_validate_is_exact_and_says_so the_default_buttons_the_personal_restore_and_the_key_row_return_are_separate_and_labelled every_recovery_control_is_reachable_and_restore_works_at_the_required_window_sizes the_recovery_scene_shows_the_location_and_the_generations
+
+
+running 14 tests
+test a_factory_reset_generation_is_labelled_and_restores_the_personal_file ... FAILED
+test a_restore_after_the_file_was_removed_writes_nothing_and_says_so ... FAILED
+test a_restore_is_listed_and_undone_after_the_configurator_reopens ... FAILED
+test a_restore_over_a_file_changed_on_disk_keeps_the_newer_file_and_shows_it ... FAILED
+test damaged_and_absent_generations_are_shown_with_why_and_never_restored ... FAILED
+test every_recovery_control_is_reachable_and_restore_works_at_the_required_window_sizes ... FAILED
+test five_generations_are_all_listed_and_nothing_more_is_claimed ... FAILED
+test restore_is_refused_while_there_are_unsaved_changes_or_a_pending_reset ... FAILED
+test restoring_a_chosen_generation_brings_back_its_exact_bytes_and_mode_and_keeps_the_replaced_file ... FAILED
+test restoring_a_file_that_does_not_validate_is_exact_and_says_so ... FAILED
+test the_backups_location_is_shown_as_readable_text ... FAILED
+test the_default_buttons_the_personal_restore_and_the_key_row_return_are_separate_and_labelled ... FAILED
+test the_newest_five_generations_are_listed_newest_first_and_the_rest_point_to_the_terminal ... FAILED
+test the_recovery_scene_shows_the_location_and_the_generations ... FAILED
+
+failures:
+
+---- a_factory_reset_generation_is_labelled_and_restores_the_personal_file stdout ----
+
+thread 'a_factory_reset_generation_is_labelled_and_restores_the_personal_file' (1164204) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- a_restore_after_the_file_was_removed_writes_nothing_and_says_so stdout ----
+
+thread 'a_restore_after_the_file_was_removed_writes_nothing_and_says_so' (1164205) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- a_restore_is_listed_and_undone_after_the_configurator_reopens stdout ----
+
+thread 'a_restore_is_listed_and_undone_after_the_configurator_reopens' (1164206) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- a_restore_over_a_file_changed_on_disk_keeps_the_newer_file_and_shows_it stdout ----
+
+thread 'a_restore_over_a_file_changed_on_disk_keeps_the_newer_file_and_shows_it' (1164207) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- damaged_and_absent_generations_are_shown_with_why_and_never_restored stdout ----
+
+thread 'damaged_and_absent_generations_are_shown_with_why_and_never_restored' (1164208) panicked at crates/tb-app/tests/configurator_recovery.rs:422:37:
+called `Result::unwrap()` on an `Err` value: Backup(Io { path: "/tmp/tb-qa-amend-t/tmp/configurator_history/damaged_absent/state/touchbar-customizer/backups", source: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" } })
+
+---- every_recovery_control_is_reachable_and_restore_works_at_the_required_window_sizes stdout ----
+
+thread 'every_recovery_control_is_reachable_and_restore_works_at_the_required_window_sizes' (1164209) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- five_generations_are_all_listed_and_nothing_more_is_claimed stdout ----
+
+thread 'five_generations_are_all_listed_and_nothing_more_is_claimed' (1164210) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- restore_is_refused_while_there_are_unsaved_changes_or_a_pending_reset stdout ----
+
+thread 'restore_is_refused_while_there_are_unsaved_changes_or_a_pending_reset' (1164211) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- restoring_a_chosen_generation_brings_back_its_exact_bytes_and_mode_and_keeps_the_replaced_file stdout ----
+
+thread 'restoring_a_chosen_generation_brings_back_its_exact_bytes_and_mode_and_keeps_the_replaced_file' (1164212) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- restoring_a_file_that_does_not_validate_is_exact_and_says_so stdout ----
+
+thread 'restoring_a_file_that_does_not_validate_is_exact_and_says_so' (1164213) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- the_backups_location_is_shown_as_readable_text stdout ----
+
+thread 'the_backups_location_is_shown_as_readable_text' (1164214) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- the_default_buttons_the_personal_restore_and_the_key_row_return_are_separate_and_labelled stdout ----
+
+thread 'the_default_buttons_the_personal_restore_and_the_key_row_return_are_separate_and_labelled' (1164215) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- the_newest_five_generations_are_listed_newest_first_and_the_rest_point_to_the_terminal stdout ----
+
+thread 'the_newest_five_generations_are_listed_newest_first_and_the_rest_point_to_the_terminal' (1164216) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+---- the_recovery_scene_shows_the_location_and_the_generations stdout ----
+
+thread 'the_recovery_scene_shows_the_location_and_the_generations' (1164217) panicked at crates/tb-app/tests/configurator_recovery.rs:119:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 122, kind: QuotaExceeded, message: "Disk quota exceeded" }
+
+
+failures:
+    a_factory_reset_generation_is_labelled_and_restores_the_personal_file
+    a_restore_after_the_file_was_removed_writes_nothing_and_says_so
+    a_restore_is_listed_and_undone_after_the_configurator_reopens
+    a_restore_over_a_file_changed_on_disk_keeps_the_newer_file_and_shows_it
+    damaged_and_absent_generations_are_shown_with_why_and_never_restored
+    every_recovery_control_is_reachable_and_restore_works_at_the_required_window_sizes
+    five_generations_are_all_listed_and_nothing_more_is_claimed
+    restore_is_refused_while_there_are_unsaved_changes_or_a_pending_reset
+    restoring_a_chosen_generation_brings_back_its_exact_bytes_and_mode_and_keeps_the_replaced_file
+    restoring_a_file_that_does_not_validate_is_exact_and_says_so
+    the_backups_location_is_shown_as_readable_text
+    the_default_buttons_the_personal_restore_and_the_key_row_return_are_separate_and_labelled
+    the_newest_five_generations_are_listed_newest_first_and_the_rest_point_to_the_terminal
+    the_recovery_scene_shows_the_location_and_the_generations
+
+test result: FAILED. 0 passed; 14 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.22s
+     Running tests/configurator_recovery.rs (/tmp/tb-qa-amend-t/debug/deps/configurator_recovery-dd1f93f5a0ad9f60)
+error: test failed, to rerun pass `-p tb-app --test configurator_recovery`

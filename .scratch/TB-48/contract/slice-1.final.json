@@ -1,0 +1,9 @@
+{
+  "ticket": "TB-48",
+  "slice": 1,
+  "seal": "sha256:8e999ff4ee486beaf163a0f5f9f2984003fe60b2601b3a7fa7a0b84e6a81cd8e",
+  "head": "995c21ea6dc75b2fbb58f5ab023708fda41d252f",
+  "at": "2026-11-25T03:58:44Z",
+  "result": "PASS",
+  "log": ".scratch/TB-48/gate/2026-11-25T035324Z-slice-1-final"
+}

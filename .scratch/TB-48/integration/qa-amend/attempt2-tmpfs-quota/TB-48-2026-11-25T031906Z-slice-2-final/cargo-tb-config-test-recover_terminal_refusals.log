@@ -1,0 +1,7 @@
+cargo test -p tb-config --locked --test recover_terminal_refusals -- --exact ids_that_are_not_a_generation_number_are_refused_and_touch_nothing an_unknown_generation_is_refused_naming_it a_generation_directory_linked_from_outside_the_store_is_refused a_generation_of_another_config_is_refused edited_generation_data_is_reported_damaged_and_never_restored a_garbled_or_unknown_format_manifest_is_refused_and_kept generation_data_swapped_for_a_symlink_is_refused a_symlinked_config_is_listed_but_never_restored_over an_unwritable_store_refuses_the_restore_and_a_retry_succeeds an_unwritable_config_directory_keeps_the_original_and_a_retry_succeeds no_room_for_the_restored_file_keeps_the_original
+
+
+   Compiling syn v3.0.9
+error: failed to write to `/tmp/tb-qa-amend-t/debug/deps/rmeta7mIRUr/full.rmeta`: Disk quota exceeded (os error 122)
+
+error: could not compile `syn` (lib) due to 1 previous error

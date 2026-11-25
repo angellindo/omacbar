@@ -1,0 +1,13 @@
+cargo test -p tb-config --locked --test config_recover -- --exact recover_writes_the_chosen_generation_and_keeps_what_it_replaces a_change_after_look_is_refused_and_both_versions_stay an_editor_that_saw_a_file_now_removed_gets_changed_and_nothing_is_created
+
+
+running 3 tests
+test a_change_after_look_is_refused_and_both_versions_stay ... ok
+test an_editor_that_saw_a_file_now_removed_gets_changed_and_nothing_is_created ... ok
+test recover_writes_the_chosen_generation_and_keeps_what_it_replaces ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.20s
+     Running tests/config_recover.rs (target/debug/deps/config_recover-86b8ea49cf3c7da2)

@@ -1,0 +1,13 @@
+python3 -B .scratch/TB-48/contract/round_trip_check.py
+
+work dir: /tmp/tb-qa-amend-gate.uQRklz/tmp/tb-round-trip-60h803zw
+built touchbar-customizer: /var/tmp/tbqa-t/debug/touchbar-customizer
+built touchbard: /var/tmp/tbqa-t/debug/touchbard
+ok start: touchbard --sim draws the seeded design (frame 1)
+ok reset-cancel: nothing written, nothing kept, editor clean
+ok reset-save: generation 1 = seeded bytes; frame 2 = a fresh daemon's frame of the saved file
+ok reopen: factory layout, clean, `recover-1` before factory reset, location shown
+ok restore: seeded bytes and 0640 back, factory file kept as generation 2, frame 3 = frame 1
+ok close: the daemon stopped with exactly three frames; the store holds generations 1 and 2
+round trip: PASS
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.18s

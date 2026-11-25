@@ -1,0 +1,14 @@
+cargo test -p tb-app --locked --test configurator_generations -- --exact the_first_run_keeps_an_absent_generation_before_writing_the_default a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new with_room_for_the_copy_a_size_limited_save_goes_through when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays
+
+
+running 4 tests
+test a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new ... ok
+test the_first_run_keeps_an_absent_generation_before_writing_the_default ... ok
+test when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays ... ok
+test with_room_for_the_copy_a_size_limited_save_goes_through ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 4.18s
+
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.20s
+     Running tests/configurator_generations.rs (target/debug/deps/configurator_generations-ceaecde6feeae8fb)

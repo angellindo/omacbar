@@ -1,0 +1,18 @@
+cargo test -p tb-app --locked --test configurator_factory_reset -- --exact loading_default_buttons_changes_only_the_draft_and_the_preview the_reset_notice_says_the_omarchy_theme_source_is_kept the_reset_notice_names_the_selected_theme_file_it_keeps cancel_brings_back_the_layer_selection_and_pending_edits_exactly save_after_a_reset_keeps_a_verified_factory_reset_generation_and_names_its_path ctrl_s_after_a_reset_keeps_a_verified_factory_reset_generation_and_names_its_path a_conflict_on_reset_save_keeps_the_newer_file_the_draft_and_cancel the_reset_scene_shows_the_factory_draft
+
+
+running 8 tests
+test a_conflict_on_reset_save_keeps_the_newer_file_the_draft_and_cancel ... ok
+test cancel_brings_back_the_layer_selection_and_pending_edits_exactly ... ok
+test ctrl_s_after_a_reset_keeps_a_verified_factory_reset_generation_and_names_its_path ... ok
+test loading_default_buttons_changes_only_the_draft_and_the_preview ... ok
+test save_after_a_reset_keeps_a_verified_factory_reset_generation_and_names_its_path ... ok
+test the_reset_notice_names_the_selected_theme_file_it_keeps ... ok
+test the_reset_notice_says_the_omarchy_theme_source_is_kept ... ok
+test the_reset_scene_shows_the_factory_draft ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.34s
+
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.21s
+     Running tests/configurator_factory_reset.rs (target/debug/deps/configurator_factory_reset-f32b83f1529650fb)

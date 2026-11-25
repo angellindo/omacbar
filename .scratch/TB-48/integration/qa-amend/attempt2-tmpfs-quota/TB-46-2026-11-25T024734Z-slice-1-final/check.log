@@ -1,0 +1,440 @@
+
+[1m== agent mirrors (CLAUDE.md = AGENTS.md, .claude = .agents)[0m
+agent mirrors in sync
+
+[1m== script tests (python unittest, no cargo)[0m
+
+[1m== fmt[0m
+
+[1m== clippy (warnings are errors)[0m
+
+[1m== tests[0m
+..............................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 190 tests in 73.598s
+
+OK
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling syn v3.0.9
+    Checking cfg-if v1.0.5
+   Compiling thiserror v2.0.21
+    Checking bitflags v2.13.2
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_core v1.0.229
+   Compiling serde v1.0.229
+   Compiling serde_derive v1.0.229
+    Checking winnow v1.0.5
+    Checking toml_parser v1.1.5+spec-1.1.0
+    Checking serde_spanned v1.1.3
+    Checking toml_datetime v0.7.5+spec-1.1.0
+    Checking toml_writer v1.2.0+spec-1.1.0
+    Checking winnow v0.7.15
+    Checking toml v0.9.12+spec-1.1.0
+   Compiling find-msvc-tools v0.1.15
+   Compiling shlex v2.0.1
+   Compiling rustix v1.1.6
+   Compiling cc v1.11.1
+    Checking linux-raw-sys v0.12.1
+    Checking tb-core v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-core)
+   Compiling version_check v0.9.5
+    Checking arrayvec v0.7.8
+    Checking once_cell v1.21.4
+    Checking memchr v2.8.3
+   Compiling zmij v1.0.23
+   Compiling blake3 v1.8.7
+    Checking smallvec v1.16.5
+   Compiling serde_json v1.0.154
+    Checking constant_time_eq v0.4.2
+    Checking itoa v1.0.18
+    Checking cpufeatures v0.3.1
+    Checking log v0.4.35
+    Checking libloading v0.8.9
+   Compiling libc v0.2.191
+   Compiling bytemuck_derive v1.12.1
+    Checking bytemuck v1.25.2
+    Checking foldhash v0.2.0
+   Compiling generic-array v0.14.7
+   Compiling pkg-config v0.3.34
+   Compiling synstructure v0.14.0
+   Compiling syn v2.0.119
+    Checking typenum v1.20.1
+   Compiling cfg_aliases v0.2.2
+    Checking hashbrown v0.17.1
+   Compiling zerofrom-derive v0.1.8
+    Checking equivalent v1.0.3
+    Checking zerofrom v0.1.8
+    Checking block-buffer v0.10.4
+    Checking crypto-common v0.1.7
+   Compiling yoke-derive v0.8.4
+   Compiling wayland-sys v0.31.11
+    Checking dlib v0.5.3
+   Compiling libm v0.2.16
+    Checking stable_deref_trait v1.2.1
+   Compiling autocfg v1.5.1
+   Compiling num-traits v0.2.19
+    Checking yoke v0.8.4
+    Checking digest v0.10.7
+   Compiling wayland-backend v0.3.17
+    Checking cpufeatures v0.2.17
+    Checking sha2 v0.10.9
+    Checking indexmap v2.14.2
+   Compiling zerovec-derive v0.11.7
+    Checking downcast-rs v1.2.1
+    Checking scoped-tls v1.0.1
+   Compiling quick-xml v0.41.0
+    Checking zerovec v0.11.9
+   Compiling displaydoc v0.2.7
+   Compiling zerocopy v0.8.63
+   Compiling wayland-client v0.31.15
+   Compiling wayland-scanner v0.31.11
+    Checking tb-config v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-config)
+   Compiling zerocopy-derive v0.8.63
+    Checking writeable v0.6.4
+    Checking tinystr v0.8.5
+    Checking rustc-hash v1.1.0
+    Checking litemap v0.8.3
+   Compiling parking_lot_core v0.9.12
+    Checking icu_locale_core v2.4.0
+    Checking naga-types v30.0.1
+    Checking potential_utf v0.1.6
+    Checking zerotrie v0.2.5
+   Compiling naga v30.0.1
+   Compiling ash v0.38.0+1.3.281
+    Checking utf_types v1.0.0
+    Checking bit-vec v0.9.1
+    Checking unicode-width v0.2.3
+    Checking scopeguard v1.2.0
+    Checking simd-adler32 v0.3.10
+    Checking raw-window-handle v0.6.2
+    Checking lock_api v0.4.14
+    Checking codespan-reporting v0.13.1
+    Checking bit-set v0.10.0
+    Checking utf8_iter v1.1.0
+    Checking icu_provider v2.4.0
+    Checking wayland-protocols v0.32.13
+    Checking half v2.7.1
+    Checking font-types v0.12.7
+    Checking memmap2 v0.9.12
+    Checking spirv v0.4.0+sdk-1.4.341.0
+    Checking allocator-api2 v0.2.21
+   Compiling crc32fast v1.5.4
+    Checking adler2 v2.0.1
+   Compiling thiserror v1.0.69
+   Compiling rustix v0.38.44
+    Checking static_assertions v1.1.0
+    Checking wgpu-types v30.0.1
+    Checking hashbrown v0.16.1
+    Checking read-fonts v0.41.0
+    Checking parking_lot v0.12.5
+    Checking icu_collections v2.4.0
+   Compiling wgpu-hal v30.0.1
+   Compiling thiserror-impl v1.0.69
+    Checking linux-raw-sys v0.4.15
+   Compiling icu_properties_data v2.4.0
+   Compiling icu_locale_fallback_data v2.4.0
+    Checking presser v0.3.1
+    Checking gpu-allocator v0.28.0
+    Checking wgpu-naga-bridge v30.0.1
+    Checking miniz_oxide v0.9.1
+    Checking wayland-protocols-wlr v0.3.12
+    Checking ordered-float v5.5.1
+    Checking polling v3.11.0
+    Checking profiling v1.0.18
+   Compiling icu_segmenter_data v2.4.0
+    Checking slab v0.4.12
+    Checking renderdoc-sys v1.1.0
+    Checking foldhash v0.1.5
+   Compiling icu_normalizer_data v2.4.0
+    Checking xkeysym v0.2.1
+    Checking hashbrown v0.15.5
+    Checking calloop v0.13.0
+    Checking flate2 v1.1.11
+    Checking miniz_oxide v0.8.9
+    Checking fdeflate v0.3.7
+   Compiling wgpu-core v30.0.1
+   Compiling slotmap v1.1.1
+   Compiling litrs v1.0.1
+    Checking cursor-icon v1.2.0
+    Checking arrayref v0.3.9
+   Compiling smithay-client-toolkit v0.19.2
+    Checking strict-num v0.1.1
+    Checking fixedbitset v0.5.7
+   Compiling getrandom v0.3.4
+    Checking xcursor v0.3.11
+    Checking wayland-cursor v0.31.14
+    Checking petgraph v0.8.3
+    Checking tiny-skia-path v0.11.4
+    Checking wayland-csd-frame v0.3.0
+   Compiling document-features v0.2.12
+    Checking icu_locale_fallback v2.4.0
+    Checking icu_properties v2.4.0
+    Checking calloop-wayland-source v0.3.0
+    Checking wgpu-core-deps-windows-linux-android v30.0.1
+    Checking skrifa v0.44.0
+   Compiling wgpu v30.0.1
+   Compiling x11-dl v2.21.0
+    Checking nom v8.0.0
+   Compiling ahash v0.8.12
+    Checking gethostname v1.1.0
+    Checking x11rb-protocol v0.13.2
+    Checking as-raw-xcb-connection v1.0.1
+    Checking linebender_resource_handle v0.1.1
+    Checking parlance v0.1.1
+    Checking zune-core v0.5.3
+    Checking pxfm v0.1.30
+    Checking moxcms v0.8.1
+    Checking zune-jpeg v0.5.15
+    Checking fontique v0.12.0
+    Checking x11rb v0.13.2
+    Checking tree_magic_mini v3.2.2
+    Checking icu_normalizer v2.4.0
+    Checking icu_segmenter v2.4.0
+    Checking parley_data v0.12.0
+    Checking tiny-skia v0.11.4
+    Checking png v0.18.1
+    Checking harfrust v0.12.0
+   Compiling winit v0.30.13
+    Checking os_pipe v1.2.3
+    Checking pin-project-lite v0.2.17
+    Checking parley_emoji v0.12.0
+    Checking tracing-core v0.1.36
+   Compiling portable-atomic v1.15.0
+    Checking percent-encoding v2.3.2
+    Checking byteorder-lite v0.1.0
+    Checking image v0.25.10
+    Checking tracing v0.1.44
+    Checking parley_engine v0.12.0
+    Checking wl-clipboard-rs v0.9.5
+    Checking sctk-adwaita v0.10.1
+    Checking taffy v0.15.1
+    Checking xkbcommon-dl v0.4.2
+    Checking wayland-protocols-plasma v0.3.12
+    Checking zeno v0.3.3
+    Checking yazi v0.2.2
+    Checking dpi v0.1.2
+    Checking smol_str v0.2.2
+    Checking uuid v1.29.1
+    Checking accesskit v0.25.2
+    Checking swash v0.2.10
+    Checking rune-staging v0.0.1 (https://github.com/anomalyco/rune?rev=f73f72cdc563534e4f7de9f5a79bed007ac42384#f73f72cd)
+    Checking rune-taffy v0.0.1 (https://github.com/anomalyco/rune?rev=f73f72cdc563534e4f7de9f5a79bed007ac42384#f73f72cd)
+    Checking arboard v3.7.0
+    Checking parley v0.12.0
+    Checking xkbcommon v0.9.0
+    Checking pollster v1.0.1
+    Checking bitflags v1.3.2
+    Checking unicode-segmentation v1.13.3
+    Checking rune-motion v0.1.0 (https://github.com/anomalyco/rune?rev=f73f72cdc563534e4f7de9f5a79bed007ac42384#f73f72cd)
+    Checking rustc-hash v2.1.3
+    Checking zeroize v1.9.1
+    Checking rune v0.0.1 (https://github.com/anomalyco/rune?rev=f73f72cdc563534e4f7de9f5a79bed007ac42384#f73f72cd)
+    Checking png v0.17.16
+    Checking tb-render v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-render)
+    Checking tb-daemon v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-daemon)
+    Checking tb-app v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4m 25s
+   Compiling cfg-if v1.0.5
+   Compiling bitflags v2.13.2
+   Compiling thiserror v2.0.21
+   Compiling serde_core v1.0.229
+   Compiling winnow v1.0.5
+   Compiling toml_parser v1.1.5+spec-1.1.0
+   Compiling serde v1.0.229
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling serde_spanned v1.1.3
+   Compiling toml_writer v1.2.0+spec-1.1.0
+   Compiling winnow v0.7.15
+   Compiling toml v0.9.12+spec-1.1.0
+   Compiling tb-core v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-core)
+   Compiling linux-raw-sys v0.12.1
+   Compiling rustix v1.1.6
+   Compiling arrayvec v0.7.8
+   Compiling once_cell v1.21.4
+   Compiling zmij v1.0.23
+   Compiling smallvec v1.16.5
+   Compiling cpufeatures v0.3.1
+   Compiling itoa v1.0.18
+   Compiling constant_time_eq v0.4.2
+   Compiling blake3 v1.8.7
+   Compiling serde_json v1.0.154
+   Compiling log v0.4.35
+   Compiling libloading v0.8.9
+   Compiling libc v0.2.191
+   Compiling bytemuck v1.25.2
+   Compiling foldhash v0.2.0
+   Compiling typenum v1.20.1
+   Compiling generic-array v0.14.7
+   Compiling hashbrown v0.17.1
+   Compiling equivalent v1.0.3
+   Compiling zerofrom v0.1.8
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling dlib v0.5.3
+   Compiling stable_deref_trait v1.2.1
+   Compiling yoke v0.8.4
+   Compiling digest v0.10.7
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling wayland-sys v0.31.11
+   Compiling libm v0.2.16
+   Compiling indexmap v2.14.2
+   Compiling downcast-rs v1.2.1
+   Compiling scoped-tls v1.0.1
+   Compiling wayland-backend v0.3.17
+   Compiling zerovec v0.11.9
+   Compiling num-traits v0.2.19
+   Compiling tb-config v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-config)
+   Compiling writeable v0.6.4
+   Compiling zerocopy v0.8.63
+   Compiling wayland-client v0.31.15
+   Compiling tinystr v0.8.5
+   Compiling rustc-hash v1.1.0
+   Compiling litemap v0.8.3
+   Compiling icu_locale_core v2.4.0
+   Compiling naga-types v30.0.1
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling scopeguard v1.2.0
+   Compiling utf_types v1.0.0
+   Compiling bit-vec v0.9.1
+   Compiling unicode-width v0.2.3
+   Compiling simd-adler32 v0.3.10
+   Compiling raw-window-handle v0.6.2
+   Compiling codespan-reporting v0.13.1
+   Compiling bit-set v0.10.0
+   Compiling utf8_iter v1.1.0
+   Compiling lock_api v0.4.14
+   Compiling icu_provider v2.4.0
+   Compiling parking_lot_core v0.9.12
+   Compiling wayland-protocols v0.32.13
+   Compiling half v2.7.1
+   Compiling font-types v0.12.7
+   Compiling memmap2 v0.9.12
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling allocator-api2 v0.2.21
+   Compiling adler2 v2.0.1
+   Compiling static_assertions v1.1.0
+   Compiling wgpu-types v30.0.1
+   Compiling hashbrown v0.16.1
+   Compiling naga v30.0.1
+   Compiling read-fonts v0.41.0
+   Compiling parking_lot v0.12.5
+   Compiling icu_collections v2.4.0
+   Compiling ash v0.38.0+1.3.281
+   Compiling linux-raw-sys v0.4.15
+   Compiling presser v0.3.1
+   Compiling gpu-allocator v0.28.0
+   Compiling rustix v0.38.44
+   Compiling thiserror v1.0.69
+   Compiling wgpu-naga-bridge v30.0.1
+   Compiling crc32fast v1.5.4
+   Compiling miniz_oxide v0.9.1
+   Compiling wayland-protocols-wlr v0.3.12
+   Compiling ordered-float v5.5.1
+   Compiling polling v3.11.0
+   Compiling profiling v1.0.18
+   Compiling xkeysym v0.2.1
+   Compiling renderdoc-sys v1.1.0
+   Compiling slab v0.4.12
+   Compiling foldhash v0.1.5
+   Compiling hashbrown v0.15.5
+   Compiling calloop v0.13.0
+   Compiling wgpu-hal v30.0.1
+   Compiling flate2 v1.1.11
+   Compiling icu_properties_data v2.4.0
+   Compiling icu_locale_fallback_data v2.4.0
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling strict-num v0.1.1
+   Compiling xcursor v0.3.11
+   Compiling fixedbitset v0.5.7
+   Compiling cursor-icon v1.2.0
+   Compiling arrayref v0.3.9
+   Compiling tiny-skia-path v0.11.4
+   Compiling wayland-csd-frame v0.3.0
+   Compiling petgraph v0.8.3
+   Compiling wayland-cursor v0.31.14
+   Compiling icu_locale_fallback v2.4.0
+   Compiling icu_properties v2.4.0
+   Compiling icu_segmenter_data v2.4.0
+   Compiling wgpu-core-deps-windows-linux-android v30.0.1
+   Compiling calloop-wayland-source v0.3.0
+   Compiling icu_normalizer_data v2.4.0
+   Compiling skrifa v0.44.0
+   Compiling nom v8.0.0
+   Compiling gethostname v1.1.0
+   Compiling linebender_resource_handle v0.1.1
+   Compiling pxfm v0.1.30
+   Compiling zune-core v0.5.3
+   Compiling parlance v0.1.1
+   Compiling x11rb-protocol v0.13.2
+   Compiling as-raw-xcb-connection v1.0.1
+   Compiling x11rb v0.13.2
+   Compiling fontique v0.12.0
+   Compiling zune-jpeg v0.5.15
+   Compiling moxcms v0.8.1
+   Compiling tree_magic_mini v3.2.2
+   Compiling icu_normalizer v2.4.0
+   Compiling smithay-client-toolkit v0.19.2
+   Compiling wgpu-core v30.0.1
+   Compiling icu_segmenter v2.4.0
+   Compiling parley_data v0.12.0
+   Compiling slotmap v1.1.1
+   Compiling getrandom v0.3.4
+   Compiling tiny-skia v0.11.4
+   Compiling png v0.18.1
+   Compiling harfrust v0.12.0
+   Compiling os_pipe v1.2.3
+   Compiling tracing-core v0.1.36
+   Compiling parley_emoji v0.12.0
+   Compiling byteorder-lite v0.1.0
+   Compiling percent-encoding v2.3.2
+   Compiling pin-project-lite v0.2.17
+   Compiling tracing v0.1.44
+   Compiling image v0.25.10
+   Compiling parley_engine v0.12.0
+   Compiling wl-clipboard-rs v0.9.5
+   Compiling sctk-adwaita v0.10.1
+   Compiling ahash v0.8.12
+   Compiling taffy v0.15.1
+   Compiling wgpu v30.0.1
+   Compiling x11-dl v2.21.0
+   Compiling xkbcommon-dl v0.4.2
+   Compiling wayland-protocols-plasma v0.3.12
+   Compiling yazi v0.2.2
+   Compiling dpi v0.1.2
+   Compiling uuid v1.29.1
+   Compiling smol_str v0.2.2
+   Compiling zeno v0.3.3
+   Compiling swash v0.2.10
+   Compiling winit v0.30.13
+   Compiling accesskit v0.25.2
+   Compiling rune-staging v0.0.1 (https://github.com/anomalyco/rune?rev=f73f72cdc563534e4f7de9f5a79bed007ac42384#f73f72cd)
+   Compiling rune-taffy v0.0.1 (https://github.com/anomalyco/rune?rev=f73f72cdc563534e4f7de9f5a79bed007ac42384#f73f72cd)
+   Compiling arboard v3.7.0
+   Compiling parley v0.12.0
+   Compiling portable-atomic v1.15.0
+   Compiling xkbcommon v0.9.0
+   Compiling pollster v1.0.1
+   Compiling zeroize v1.9.1
+   Compiling unicode-segmentation v1.13.3
+   Compiling rustc-hash v2.1.3
+   Compiling rune-motion v0.1.0 (https://github.com/anomalyco/rune?rev=f73f72cdc563534e4f7de9f5a79bed007ac42384#f73f72cd)
+   Compiling bitflags v1.3.2
+   Compiling png v0.17.16
+   Compiling rune v0.0.1 (https://github.com/anomalyco/rune?rev=f73f72cdc563534e4f7de9f5a79bed007ac42384#f73f72cd)
+   Compiling tb-render v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-render)
+   Compiling tb-daemon v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-daemon)
+   Compiling tb-app v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-app)
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "-m64" "/tmp/tb-qa-amend-t/debug/deps/rustcssxRYG/symbols.o" "<257 object files omitted>" "-Wl,--as-needed" "-Wl,-Bstatic" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib/{libtest-*,libgetopts-*,librustc_std_workspace_std-*}.rlib" "/tmp/tb-qa-amend-t/debug/deps/{libtb_app-17dbf3d76b673134,libtb_render-831dca2e70329555,libpng-395d9089a26f45ff,libbitflags-2afdb0ea1e7ea8ed,libtb_config-f0f636bd0755bce1,libsha2-5ef5b745670680f0,libcpufeatures-760f8eb8e02e5740,libdigest-1a933b50386c3fd9,libblock_buffer-7ea483ab66ff0527,libcrypto_common-fd1c27accf0d276d,libgeneric_array-e8068c732558ea0f,libtypenum-861a1b142d2f5196,libtb_core-bb70519fe4b672ae,libtoml-0780f0221ab9c5df,libtoml_writer-8c17c262595708f4,libwinnow-856c8f8ecbf8b190,libtoml_parser-4950131723197ea4,libwinnow-ebdd0a3fe3306e5f,libserde_spanned-8eacf2ac805f0888,libtoml_datetime-31172740e0bf70e8,librune-f5a9b70eaef9eccb,libblake3-8c646498795401d0,libconstant_time_eq-5d470d37c957f4ad,libcpufeatures-7ad9ecece7b1d274,libpollster-a6de2cf12ca82221,librustc_hash-92e9905c259a906a,libswash-bed40e9c2fd50236,libyazi-9cd19701697c1d25,libzeno-45590f4fcc029be1,librune_staging-3a232b702aea5d8d,libserde-56792aa87df7b3e7,libportable_atomic-39f51bab433ac13b,librune_taffy-7ba23699548baa3b,libtaffy-4979d8b10bfbaa85,libslotmap-dd0b565e996a5c6e,libunicode_segmentation-12bead63554aaacc,libparley-504f8fca540032e5,libparley_engine-f6ea3cc3decaa2ee,libharfrust-016b9f27c11410b5,libskrifa-1acb683e7e65e50d,libparley_emoji-d8bbf37fedebad9d,libparley_data-26abd73c78eebaab,libicu_segmenter-953fa58ae692f034,libicu_locale_fallback-3f4fbd9e3d25e262,libicu_locale_fallback_data-1a1a17fb81ce6d8a,libicu_segmenter_data-af032c01f4d8f38f,libicu_properties-ddac29997bc5d916,libicu_properties_data-e39059abd6e5a661,libicu_normalizer-637562dcc392ebe7,libicu_normalizer_data-900d5e4bb8697ac7,libicu_collections-633f00c772c73a58,libutf8_iter-2230f89107eb8289,libutf_types-26fc87f825aa4d4c,libpotential_utf-f1eeec60c1020138,libicu_provider-b38fc1e540d36e8d,libzerotrie-9a4dabeacc7d7fd2,libicu_locale_core-0b1ba9a38bdbece2,libwriteable-5f305ca1370accff,libtinystr-cf5637719f54bc7e,libzerovec-a9de078087796cf0,libyoke-30b9d452dedf3527,libstable_deref_trait-dd63e33edd9b16c7,libzerofrom-0bbc3735ba29308a,liblitemap-8ff28072a1738169,libfontique-f4f8b425e817e977,liblinebender_resource_handle-17e24320fd6828b6,libread_fonts-b1ccae6eab1f974d,libfont_types-324bf66bc5047fe3,libparlance-9b37816f06b45b50,libarboard-ac912254e20343bf,libimage-35c17ec77c486516,libbyteorder_lite-e3ba1f476e314c6c,libmoxcms-3e01f1edd988b3ff,libpxfm-2030937aa57c3791,libpng-288aa421a1ce2894,libflate2-7730a42faab12e22,libminiz_oxide-0ebe605ecabf61e6,libfdeflate-5d4fd5d8e9464cbb,libsimd_adler32-84a77bceba119e7e,libcrc32fast-77ae14d1f565457f,libzune_jpeg-2d8cfafdfe969d55,libzune_core-d556d9164adcd51f,libwl_clipboard_rs-8213fcf82d835afb,libtree_magic_mini-8923d58fe12f7dfe,libnom-31136b6b173c5dae,libpetgraph-f9c33754132d63bd,libhashbrown-9d6128ab52224739,libfoldhash-bd84164296c5ea9b,libfixedbitset-97b0d9cd9b6c2678,libos_pipe-007d45fca297a72d,libzeroize-d45de262a963a8d8,libxkbcommon-9d439f681e8b1b69,libwgpu-16879c0e09e97c0f,libwgpu_core-1487bd1fd3ca09de,libwgpu_hal-1d7f86a477711ed4,librenderdoc_sys-83dff290356f7755,libprofiling-ec07052b1fb2abe3,libwgpu_naga_bridge-8f0ed85640657a97,libordered_float-57fbea55e2dbd73c,libgpu_allocator-956ca76f7c58b497,libpresser-52c14eeb965c7865,libhashbrown-5a47e372dfb6fa47,liballocator_api2-a5c478ab563f60d2,libnaga-b8c1725624c64d07,liblibm-afc28eb4932a1c16,libunicode_ident-bd574495a17d79be,libbit_set-310eaf430e222341,libbit_vec-252163ec18241469,libhalf-76265b94a38d7eef,libcodespan_reporting-9d237be7452bebc8,libunicode_width-f7797853200f855e,libnum_traits-7a7cc70445a018b0,libspirv-6595bc6e497b4116,libthiserror-399f5974f7b796f5,libparking_lot-7e07c02ce73b081c,libparking_lot_core-8d434c1d71935792,liblock_api-a599ee6f8881c63e,libscopeguard-69394e805e6a14e3,libash-67dafe5e81a0d3bf,libwgpu_types-0aafd489f22302b8,libstatic_assertions-e8cd5f220f544b46,libnaga_types-b2e7e09f95214718,libindexmap-0619d8baf37c8d6a,libequivalent-e447054188bfe4ca,librustc_hash-59ab4893ab4a04da,libhashbrown-72aa7ed0b991390a,libfoldhash-893c35f08e6f96fe,librune_motion-c798ab687df8e704,libwinit-735587655787326c,libsctk_adwaita-3053826ed575f040,libtiny_skia-ed7d81d050051809,libarrayvec-f1a75d58158bfcc3,libtiny_skia_path-beea6b636b7798c1,libstrict_num-74845a6f743c561d,libarrayref-e392c953fe7ccaff,libbytemuck-43220b5b805f6cbc,libpercent_encoding-b93cf8b6451577a6,libx11rb-f40c438740b5ec7a,libgethostname-22d2446426a1ef10,libas_raw_xcb_connection-8231d2237b4687a6,libx11rb_protocol-c50b03fd6df7436b,libwayland_protocols_plasma-803c4525bbbc6570,libahash-7f83dcd5571e31a0,libgetrandom-4b695cba10c49a98,libzerocopy-66c858657993f47b,libsmithay_client_toolkit-30c35da4c5de989b,libwayland_cursor-7c09d9c868bece8f,libxcursor-57e105a0ca10dcbd,libwayland_protocols_wlr-f25eebda48636437,libwayland_protocols-1b8be9ba19673241,libwayland_csd_frame-c9ae71a8e52d0e59,libcalloop_wayland_source-de4f80fba6ecb2fd,libwayland_client-193d52ea2a9a2f14,libwayland_backend-7120bb4ec9d93b24,libdowncast_rs-fa7ae50102f16939,libscoped_tls-e502c76d08a8394f,libwayland_sys-38fd25df38d4b61e,libsmallvec-079187b0336b0633,libcalloop-5cf1fd830be8fba0,libthiserror-36b54613119e396d,librustix-9d9e62968ec50639,liblinux_raw_sys-c716b7958dff9840,libpolling-ed9f825f7986278c,librustix-764f6fff4ace0206,liblinux_raw_sys-107ab65f25c19309,libmemmap2-dd5dadca0fc3f076,libx11_dl-cf3d3b023c050d62,liblibc-d9a15f8c7c47405c,libxkbcommon_dl-195d27a8442a811b,libonce_cell-da84208f1cd9c2f5,liblog-f7924a499d154cf3,libxkeysym-76d4f26804cdbd52,libdlib-4be4dd8fb47950ec,liblibloading-7ef5c9fdca00d5c6,libcfg_if-d4e7e9e71e068edb,libtracing-e7007bc5e82648fb,libpin_project_lite-ff697bb36ac450c7,libtracing_core-8e608480326a3e20,libbitflags-6c257639cd188080,libsmol_str-cc9d02ccd71b329f,libcursor_icon-3978bea561dc526b,libdpi-dae688b0dea4959d,libraw_window_handle-b31f1fd0b36c2720,libserde_json-0e8808e43f8bcca2,libmemchr-91da15ba0c3a2bf4,libitoa-f7f3336f2261d552,libzmij-1dc92abe7ad7f8a5,libserde_core-1817f87f8a4126a9,libaccesskit-53174bf27a967182,libuuid-dc608e820aa6da1d}.rlib" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-Wl,-Bdynamic" "-lxkbcommon" "-ldl" "-ldl" "-lgcc_s" "-lutil" "-lrt" "-lpthread" "-lm" "-ldl" "-lc" "-L" "/tmp/tb-qa-amend-t/debug/deps/rustcssxRYG/raw-dylibs" "-B<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/bin/gcc-ld" "-fuse-ld=lld" "-Wl,--eh-frame-hdr" "-Wl,-z,noexecstack" "-L" "/tmp/tb-qa-amend-t/debug/build/blake3-9653bce4897e2c44/out" "-L" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib" "-o" "/tmp/tb-qa-amend-t/debug/deps/configurator_factory_reset-f32b83f1529650fb" "-Wl,--gc-sections" "-pie" "-Wl,-z,relro,-z,now" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace and instructions to reproduce the bug.
+          LLVM ERROR: IO failure on output stream: Disk quota exceeded
+          collect2: error: ld returned 1 exit status
+          
+
+error: could not compile `tb-app` (test "configurator_factory_reset") due to 1 previous error

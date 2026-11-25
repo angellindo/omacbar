@@ -1,0 +1,22 @@
+cargo test -p tb-config --locked --test recover_terminal -- --exact list_names_the_store_and_every_generation_of_this_config_with_its_health list_and_verify_work_without_a_config_a_store_or_a_display_and_create_nothing the_store_follows_home_when_xdg_state_home_is_unset_or_relative restore_brings_back_the_chosen_generation_byte_for_byte_with_its_mode restore_keeps_a_generation_of_the_file_it_replaces restore_works_over_an_invalid_config_and_keeps_its_exact_bytes restore_into_a_missing_file_creates_it_and_records_the_absence restore_into_a_missing_directory_creates_it_and_records_that_it_was_missing returning_to_no_file_needs_remove_file_and_keeps_the_removed_file a_change_while_restore_waits_is_a_conflict_that_writes_nothing a_restored_generation_can_be_restored_again_by_a_later_run usage_errors_exit_2_and_touch_nothing
+
+
+running 12 tests
+test a_change_while_restore_waits_is_a_conflict_that_writes_nothing ... ok
+test a_restored_generation_can_be_restored_again_by_a_later_run ... ok
+test list_and_verify_work_without_a_config_a_store_or_a_display_and_create_nothing ... ok
+test list_names_the_store_and_every_generation_of_this_config_with_its_health ... ok
+test restore_brings_back_the_chosen_generation_byte_for_byte_with_its_mode ... ok
+test restore_into_a_missing_directory_creates_it_and_records_that_it_was_missing ... ok
+test restore_into_a_missing_file_creates_it_and_records_the_absence ... ok
+test restore_keeps_a_generation_of_the_file_it_replaces ... ok
+test restore_works_over_an_invalid_config_and_keeps_its_exact_bytes ... ok
+test returning_to_no_file_needs_remove_file_and_keeps_the_removed_file ... ok
+test the_store_follows_home_when_xdg_state_home_is_unset_or_relative ... ok
+test usage_errors_exit_2_and_touch_nothing ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.42s
+
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running tests/recover_terminal.rs (/var/tmp/tbqa-t/debug/deps/recover_terminal-c922595971a74a70)

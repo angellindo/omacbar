@@ -1,0 +1,26 @@
+1795576800559882233 2026-11-25T03:20:00Z waiting for shared thermal lock
+1795576800560054621 2026-11-25T03:20:00Z lock acquired
+1795576800565069893 2026-11-25T03:20:00Z start: CPU 7, 63 C
+head=995c21ea6dc75b2fbb58f5ab023708fda41d252f seal=sha256:4402224f1193ee4c96d1d73d4d6e873e73fec918a7616bcc7ae1888ddb37bba7 start=2026-11-25T03:20:00Z toolchain=1.99.1
+pipeline-gate: final: contract is not green
+slice 4 · seal sha256:4402224f1193… · head 995c21ea · run 8 under this seal
+  QA-01: RED_BEHAVIOR
+  QA-02: RED_BEHAVIOR
+  QA-03: RED_BEHAVIOR
+  QA-04: RED_BEHAVIOR
+  QA-05: RED_BEHAVIOR
+  QA-06: RED_BEHAVIOR
+  QA-07: RED_BEHAVIOR
+  QA-08: RED_BEHAVIOR
+  QA-09: RED_BEHAVIOR
+  QA-10: RED_BEHAVIOR
+  QA-11: RED_BEHAVIOR
+  QA-12: RED_BEHAVIOR
+  QA-13: RED_BEHAVIOR
+  QA-14: RED_BEHAVIOR
+  round-trip: FAILED
+  seen_red: QA-01, QA-02, QA-03, QA-04, QA-05, QA-06, QA-07, QA-08, QA-09, QA-10, QA-11, QA-12, QA-13, QA-14
+  never_red: (none)
+  log: .scratch/TB-48/gate/2026-11-25T032000Z-slice-4-final
+gate rc=1 end=2026-11-25T03:20:04Z
+1795576804089818332 2026-11-25T03:20:04Z end: peak 63 C, thermal pauses 0, exit 1

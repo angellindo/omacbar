@@ -1,0 +1,15 @@
+cargo test -p tb-config --locked --test recover_terminal_validation -- --exact a_restored_valid_config_is_reported_valid_with_its_omarchy_theme_source a_restored_valid_config_names_the_theme_file_it_validates_with a_restored_file_that_is_not_toml_is_restored_and_the_parser_diagnostic_is_shown a_restored_config_whose_theme_file_is_missing_is_restored_and_says_why_the_daemon_refuses_it restoring_an_absence_with_remove_file_never_recreates_the_file
+
+
+running 5 tests
+test a_restored_config_whose_theme_file_is_missing_is_restored_and_says_why_the_daemon_refuses_it ... ok
+test a_restored_file_that_is_not_toml_is_restored_and_the_parser_diagnostic_is_shown ... ok
+test a_restored_valid_config_is_reported_valid_with_its_omarchy_theme_source ... ok
+test a_restored_valid_config_names_the_theme_file_it_validates_with ... ok
+test restoring_an_absence_with_remove_file_never_recreates_the_file ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.43s
+
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running tests/recover_terminal_validation.rs (target/debug/deps/recover_terminal_validation-dac518bc0bcea319)

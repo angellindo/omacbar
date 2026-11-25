@@ -1,0 +1,16 @@
+cargo test -p tb-daemon --locked --test touchbard_generations -- --exact the_first_run_keeps_an_absent_generation_under_an_absolute_xdg_state_home the_first_run_into_an_existing_empty_config_directory_records_that_it_existed without_an_absolute_xdg_state_home_the_store_is_under_home the_first_generation_survives_a_restart_untouched two_daemons_starting_at_once_on_one_profile_keep_exactly_one_generation an_existing_hand_written_profile_is_drawn_and_left_as_it_was
+
+
+running 6 tests
+test an_existing_hand_written_profile_is_drawn_and_left_as_it_was ... ok
+test the_first_generation_survives_a_restart_untouched ... ok
+test the_first_run_into_an_existing_empty_config_directory_records_that_it_existed ... ok
+test the_first_run_keeps_an_absent_generation_under_an_absolute_xdg_state_home ... ok
+test two_daemons_starting_at_once_on_one_profile_keep_exactly_one_generation ... ok
+test without_an_absolute_xdg_state_home_the_store_is_under_home ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.86s
+
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.33s
+     Running tests/touchbard_generations.rs (/var/tmp/tbqa-t/debug/deps/touchbard_generations-74004bb321183669)

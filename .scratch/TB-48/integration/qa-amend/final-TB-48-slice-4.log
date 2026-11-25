@@ -1,0 +1,26 @@
+1795579655966346122 2026-11-25T04:07:35Z waiting for shared thermal lock
+1795579655966526295 2026-11-25T04:07:35Z lock acquired
+1795579655972049578 2026-11-25T04:07:35Z start: CPU 7, 58 C
+head=995c21ea6dc75b2fbb58f5ab023708fda41d252f seal=sha256:4402224f1193ee4c96d1d73d4d6e873e73fec918a7616bcc7ae1888ddb37bba7 start=2026-11-25T04:07:36Z toolchain=1.99.1
+slice 4 · seal sha256:4402224f1193… · head 995c21ea · run 9 under this seal
+  QA-01: GREEN
+  QA-02: GREEN
+  QA-03: GREEN
+  QA-04: GREEN
+  QA-05: GREEN
+  QA-06: GREEN
+  QA-07: GREEN
+  QA-08: GREEN
+  QA-09: GREEN
+  QA-10: GREEN
+  QA-11: GREEN
+  QA-12: GREEN
+  QA-13: GREEN
+  QA-14: GREEN
+  round-trip: GREEN
+  seen_red: QA-01, QA-02, QA-03, QA-04, QA-05, QA-06, QA-07, QA-08, QA-09, QA-10, QA-11, QA-12, QA-13, QA-14
+  never_red: (none)
+  log: .scratch/TB-48/gate/2026-11-25T040736Z-slice-4-final
+pipeline-gate --final: PASS (slice 4 @ 995c21ea)
+gate rc=0 end=2026-11-25T04:11:46Z
+1795579906878119179 2026-11-25T04:11:46Z end: peak 73 C, thermal pauses 0, exit 0

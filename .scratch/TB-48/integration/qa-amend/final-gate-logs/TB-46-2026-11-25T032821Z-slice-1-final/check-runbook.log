@@ -1,0 +1,7 @@
+python3 -B -m unittest discover -s scripts/tests -p test_hardware_runbook.py
+
+............
+----------------------------------------------------------------------
+Ran 12 tests in 0.011s
+
+OK

@@ -1,0 +1,36 @@
+python3 -B .scratch/TB-48/contract/xdg_decoy_check.py
+
+$ XDG_STATE_HOME=<decoy> nice -n 19 cargo test -p tb-app --locked --test active_theme_snap --test configurator_generations --test configurator_save_receipt --test editing_snapshots --test save_flow_script
+$ XDG_STATE_HOME=<decoy> nice -n 19 cargo test -p tb-config --locked --test recover_terminal --test recover_terminal_refusals --test recover_terminal_validation
+$ XDG_STATE_HOME=<decoy> nice -n 19 cargo test -p tb-daemon --locked --test doctor_config --test selected_theme_agreement --test touchbard_cli --test touchbard_config --test touchbard_emit --test touchbard_generations --test touchbard_keys --test touchbard_recovery --test touchbard_sim_window --test touchbard_theme --test touchbard_theme_live
+   Compiling tb-app v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-app)
+error: failed to write `/tmp/tb-qa-amend-t/debug/.fingerprint/tb-app-774e44c5badc4177/invoked.timestamp`
+
+Caused by:
+  Disk quota exceeded (os error 122)
+warning: build failed, waiting for other jobs to finish...
+error: failed to write `/tmp/tb-qa-amend-t/debug/.fingerprint/tb-app-3f0ce221a9466090/invoked.timestamp`
+
+Caused by:
+  Disk quota exceeded (os error 122)
+   Compiling syn v3.0.9
+   Compiling blake3 v1.8.7
+error: failed to write `/tmp/tb-qa-amend-t/debug/.fingerprint/blake3-cf3ab56c6506b8f8/invoked.timestamp`
+
+Caused by:
+  Disk quota exceeded (os error 122)
+warning: build failed, waiting for other jobs to finish...
+error: failed to write to `/tmp/tb-qa-amend-t/debug/deps/rmetagYNahb/full.rmeta`: Disk quota exceeded (os error 122)
+
+error: could not compile `syn` (lib) due to 1 previous error
+   Compiling tb-daemon v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-daemon)
+error: failed to write `/tmp/tb-qa-amend-t/debug/.fingerprint/tb-daemon-eef42e69694c11ec/invoked.timestamp`
+
+Caused by:
+  Disk quota exceeded (os error 122)
+warning: build failed, waiting for other jobs to finish...
+error: failed to write `/tmp/tb-qa-amend-t/debug/.fingerprint/tb-daemon-74004bb321183669/invoked.timestamp`
+
+Caused by:
+  Disk quota exceeded (os error 122)
+tests failed in: ['tb-app', 'tb-config', 'tb-daemon']

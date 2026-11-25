@@ -1,0 +1,37 @@
+cargo test -p tb-config --locked --test config_generations -- --exact the_first_write_into_a_missing_directory_keeps_an_absent_generation_before_the_default the_first_write_into_an_existing_empty_directory_records_that_the_directory_existed a_save_keeps_the_exact_hand_written_bytes_and_mode_it_replaces_and_keeps_the_file_mode the_store_and_every_generation_are_private_to_the_user a_new_config_file_is_created_private a_resolved_save_and_an_acknowledged_overwrite_keep_generations_and_the_overwrite_backup an_unchanged_save_reuses_the_newest_verified_generation reads_keep_no_generation refused_saves_keep_no_generation_and_leave_the_file saving_over_an_invalid_personal_file_keeps_its_exact_bytes generations_outlive_their_config_file_and_are_never_deleted a_listing_names_only_the_generations_of_that_config creating_the_store_beside_the_theme_hook_raises_no_theme_switch the_store_is_under_an_absolute_xdg_state_home_else_under_home
+
+
+running 14 tests
+test a_listing_names_only_the_generations_of_that_config ... ok
+test a_new_config_file_is_created_private ... ok
+test a_resolved_save_and_an_acknowledged_overwrite_keep_generations_and_the_overwrite_backup ... ok
+test a_save_keeps_the_exact_hand_written_bytes_and_mode_it_replaces_and_keeps_the_file_mode ... ok
+test an_unchanged_save_reuses_the_newest_verified_generation ... ok
+test creating_the_store_beside_the_theme_hook_raises_no_theme_switch ... ok
+test generations_outlive_their_config_file_and_are_never_deleted ... ok
+test reads_keep_no_generation ... ok
+test refused_saves_keep_no_generation_and_leave_the_file ... ok
+test saving_over_an_invalid_personal_file_keeps_its_exact_bytes ... ok
+test the_first_write_into_a_missing_directory_keeps_an_absent_generation_before_the_default ... ok
+test the_first_write_into_an_existing_empty_directory_records_that_the_directory_existed ... ok
+test the_store_and_every_generation_are_private_to_the_user ... ok
+test the_store_is_under_an_absolute_xdg_state_home_else_under_home ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.59s
+
+
+   Compiling syn v3.0.9
+   Compiling blake3 v1.8.7
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.21
+   Compiling rustix v1.1.6
+   Compiling thiserror v2.0.21
+   Compiling serde v1.0.229
+   Compiling linux-raw-sys v0.12.1
+   Compiling constant_time_eq v0.4.2
+   Compiling memchr v2.8.3
+   Compiling serde_json v1.0.154
+   Compiling tb-core v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-core)
+   Compiling tb-config v0.1.0 (/home/angellindo/.t3/worktrees/touchbar-customizer/t3-2f77e6de-239ed761e7311b5b/crates/tb-config)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 41.77s
+     Running tests/config_generations.rs (/var/tmp/tbqa-t/debug/deps/config_generations-2142a967f5091a72)

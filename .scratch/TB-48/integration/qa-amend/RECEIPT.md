@@ -68,4 +68,43 @@ Scope noted in TB-48's spec-notes: only `env_remove("XDG_STATE_HOME")` (+ commen
 
 ## Green on the integrated tree and final records
 
-See the next section (written after the `--final` runs on the commit that carries this receipt).
+Contract commit `995c21ea6dc75b2fbb58f5ab023708fda41d252f` (amended tests, seals, archives, red
+evidence; no product file). `scripts/pipeline-gate.py --final` for all five slices, one at a time
+through the same thermal wrapper, with `scripts/check.sh` (mirrors, 190 Python tests, fmt, clippy
+`-D warnings`, `cargo test --workspace`, file size) green in each run:
+
+| Slice | Seal | Final record |
+|---|---|---|
+| TB-46 s1 | `d73153ea…` | PASS @ 995c21ea, log `final-gate-logs/TB-46-2026-11-25T032821Z-slice-1-final` |
+| TB-48 s1 | `8e999ff4…` | PASS @ 995c21ea (seen_red all 42 required, never_red empty), `final-gate-logs/TB-48-2026-11-25T035324Z-slice-1-final` |
+| TB-48 s2 | `7e6bf614…` | PASS @ 995c21ea, `final-gate-logs/TB-48-2026-11-25T035902Z-slice-2-final` |
+| TB-48 s3 | `70e1d531…` | PASS @ 995c21ea, `final-gate-logs/TB-48-2026-11-25T040320Z-slice-3-final` |
+| TB-48 s4 | `4402224f…` | PASS @ 995c21ea, `final-gate-logs/TB-48-2026-11-25T040736Z-slice-4-final` |
+
+The commit after 995c21e adds only these records, the appended evidence and logs under `.scratch/`.
+
+### Two failed --final attempts first (environment, kept in full)
+
+1. `attempt1-long-target/`: worktree `target/` (`CARGO_TARGET_DIR=<worktree>/target`). Every
+   contract was green, but `check.sh` failed on TB-48 s1 QA-19
+   (`a_socket_or_a_directory_at_the_config_path_is_refused`): `UnixListener::bind` inside the test
+   panics with "path must be shorter than SUN_LEN". The fixture binds at
+   `CARGO_TARGET_TMPDIR/config_generation_refusals/socket/home/.config/touchbar-customizer/config.toml`,
+   169 bytes under the worktree path (limit 108). The panic is in the test's own setup, before
+   any product code runs: an environment limit, not a product defect. The gate's own case run
+   reported it GREEN because that `target/` had been seeded from `/tmp/tb48t`. Cargo reused a
+   per-package test binary with `/tmp/tb48t/tmp` compiled in; check.sh's workspace build then
+   rebuilt it with the long path. The same applies to the earlier QA-19 GREEN at b0de64b
+   (`integration/merged`). TB-48's own approved finals ran with `CARGO_TARGET_DIR=/tmp/tb48t`.
+2. `attempt2-tmpfs-quota/`: fresh short target in `/tmp`. The `/tmp` tmpfs quota ran out during
+   linking (`LLVM ERROR: IO failure on output stream: Disk quota exceeded`); contracts showed
+   COMPILE_ERROR / RED_BEHAVIOR from the broken build, nothing about the code.
+3. Passing run: fresh private target `/var/tmp/tbqa-t` on disk. The socket path is 98 bytes there,
+   and every binary was built in that target. `gate-inner.sh` takes it through `GATE_TARGET`.
+
+Every attempt's run is in the evidence files (the gate appended; nothing removed). The previous
+final records were archived before the gate deleted them.
+
+Follow-up for the contract owner (not done here: sealed Rust file, outside this amendment): QA-19
+passes only when `CARGO_TARGET_DIR` gives a socket path under 108 bytes. A checkout at a long path
+with the default `target/` fails `check.sh` for that reason alone.
