@@ -1,0 +1,68 @@
+python3 -B -m unittest discover -s scripts/tests -p test_rehearsal*.py
+
+...........................................F.F........FF.....F
+======================================================================
+FAIL: test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own (test_rehearsal_run.Expectations.test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_rehearsal_run.py", line 355, in test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own
+    self.assertEqual(p.returncode, 0, f"a nominal run with faithful binaries passes: {p.stdout}{p.stderr}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : a nominal run with faithful binaries passes: stopped: scenario symlink: missing or invalid save receipt: expected a regular file, found absent; nothing settled or restored; current bytes kept, original in /tmp/tb-qa-amend-gate.eTi2nx/tmp/tb-rehearsal-om52ud6e/tmpdir/tb-rehearsal-mujxrka8/stores/symlink
+scenario symlink failed: {'name': 'symlink', 'passed': False, 'save_exit': 0, 'edited_label_shown': True}
+simulator stage failed: {}
+rehearsal FAILED; profile /tmp/tb-qa-amend-gate.eTi2nx/tmp/tb-rehearsal-om52ud6e/tmpdir/tb-rehearsal-mujxrka8; report /tmp/tb-qa-amend-gate.eTi2nx/tmp/tb-rehearsal-om52ud6e/report.json
+
+
+======================================================================
+FAIL: test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over (test_rehearsal_run.Expectations.test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_rehearsal_run.py", line 440, in test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over
+    hit = self.assertInjectionSurvives("target")
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_rehearsal_run.py", line 417, in assertInjectionSurvives
+    self.assertFalse(token.exists(), f"the {kind} injection happened")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false : the target injection happened
+
+======================================================================
+FAIL: test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own (test_rehearsal_run.SaveReceipt.test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_rehearsal_run.py", line 355, in test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own
+    self.assertEqual(p.returncode, 0, f"a nominal run with faithful binaries passes: {p.stdout}{p.stderr}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : a nominal run with faithful binaries passes: stopped: scenario symlink: missing or invalid save receipt: expected a regular file, found absent; nothing settled or restored; current bytes kept, original in /tmp/tb-qa-amend-gate.eTi2nx/tmp/tb-rehearsal-rjnrzalk/tmpdir/tb-rehearsal-tu03cyb3/stores/symlink
+scenario symlink failed: {'name': 'symlink', 'passed': False, 'save_exit': 0, 'edited_label_shown': True}
+simulator stage failed: {}
+rehearsal FAILED; profile /tmp/tb-qa-amend-gate.eTi2nx/tmp/tb-rehearsal-rjnrzalk/tmpdir/tb-rehearsal-tu03cyb3; report /tmp/tb-qa-amend-gate.eTi2nx/tmp/tb-rehearsal-rjnrzalk/report.json
+
+
+======================================================================
+FAIL: test_a_save_that_replaces_the_link_instead_of_refusing_fails_the_run (test_rehearsal_run.SaveReceipt.test_a_save_that_replaces_the_link_instead_of_refusing_fails_the_run)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_rehearsal_run.py", line 481, in test_a_save_that_replaces_the_link_instead_of_refusing_fails_the_run
+    self.assertInjectionSurvives("link-saved")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_rehearsal_run.py", line 421, in assertInjectionSurvives
+    self.assertNotEqual(p.returncode, 0, f"the run fails on {kind}: {p.stdout}{p.stderr}")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 == 0 : the run fails on link-saved: rehearsal passed; profile /tmp/tb-qa-amend-gate.eTi2nx/tmp/tb-rehearsal-raqmh77u/tmpdir/tb-rehearsal-2au298wy; report /tmp/tb-qa-amend-gate.eTi2nx/tmp/tb-rehearsal-raqmh77u/report.json
+
+
+======================================================================
+FAIL: test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over (test_rehearsal_run.SaveReceipt.test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_rehearsal_run.py", line 440, in test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over
+    hit = self.assertInjectionSurvives("target")
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_rehearsal_run.py", line 417, in assertInjectionSurvives
+    self.assertFalse(token.exists(), f"the {kind} injection happened")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false : the target injection happened
+
+----------------------------------------------------------------------
+Ran 62 tests in 29.634s
+
+FAILED (failures=5)

@@ -1,0 +1,95 @@
+cargo test -p tb-config --locked --test config_generation_refusals -- --exact a_symlinked_config_is_shown_but_never_written_through_or_replaced a_dangling_symlink_is_not_replaced_by_the_first_default a_hard_linked_config_is_refused_and_both_names_keep_their_bytes a_fifo_at_the_config_path_is_refused_without_blocking a_socket_or_a_directory_at_the_config_path_is_refused a_store_readable_by_others_is_refused_before_the_file_changes a_symlinked_store_swapped_in_after_generations_exist_is_refused_and_loses_nothing a_store_inside_the_config_directory_is_refused a_store_that_cannot_be_written_aborts_the_save_and_a_retry_succeeds_once_it_can a_symlinked_config_directory_or_state_directory_loses_no_version a_store_path_that_is_a_file_is_refused_with_its_path
+
+
+   Compiling tb-config v0.1.0 (/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/crates/tb-config)
+error[E0432]: unresolved imports `tb_config::Backups`, `tb_config::Generation`, `tb_config::GenerationKind`, `tb_config::Health`
+  --> crates/tb-config/tests/support/generations.rs:15:17
+   |
+15 | use tb_config::{Backups, Generation, GenerationKind, Health};
+   |                 ^^^^^^^  ^^^^^^^^^^  ^^^^^^^^^^^^^^  ^^^^^^ no `Health` in the root
+   |                 |        |           |
+   |                 |        |           no `GenerationKind` in the root
+   |                 |        no `Generation` in the root
+   |                 no `Backups` in the root
+
+error[E0432]: unresolved import `tb_config::Backups`
+  --> crates/tb-config/tests/config_generation_refusals.rs:23:17
+   |
+23 | use tb_config::{Backups, ConfigFile, ConfigFileError, Loaded};
+   |                 ^^^^^^^ no `Backups` in the root
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+  --> crates/tb-config/tests/config_generation_refusals.rs:30:17
+   |
+30 |     ConfigFile::protected(&profile.config, profile.backups())
+   |                 ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+   |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+  --> crates/tb-config/src/file.rs:71:5
+   |
+71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant named `Unsupported` found for enum `ConfigFileError`
+  --> crates/tb-config/tests/config_generation_refusals.rs:38:43
+   |
+38 |     matches!(result, Err(ConfigFileError::Unsupported { .. }))
+   |                                           ^^^^^^^^^^^ variant not found in `ConfigFileError`
+
+error[E0599]: no variant, associated function, or constant named `Backup` found for enum `ConfigFileError` in the current scope
+  --> crates/tb-config/tests/config_generation_refusals.rs:42:43
+   |
+42 |     matches!(result, Err(ConfigFileError::Backup(_)))
+   |                                           ^^^^^^ variant, associated function, or constant not found in `ConfigFileError`
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generation_refusals.rs:116:50
+    |
+116 |     let loaded = within_wait(move || ConfigFile::protected(&config, Backups::at(&store)).load(&theme()));
+    |                                                  ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+    |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+   --> crates/tb-config/src/file.rs:71:5
+    |
+ 71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generation_refusals.rs:136:50
+    |
+136 |     let socket = within_wait(move || ConfigFile::protected(&config, Backups::at(&store)).load(&theme()));
+    |                                                  ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+    |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+   --> crates/tb-config/src/file.rs:71:5
+    |
+ 71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generation_refusals.rs:198:36
+    |
+198 |         let mut file = ConfigFile::protected(&p.config, Backups::at(&store));
+    |                                    ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+    |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+   --> crates/tb-config/src/file.rs:71:5
+    |
+ 71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generation_refusals.rs:209:29
+    |
+209 |     let first = ConfigFile::protected(&missing.config, Backups::at(&inside)).load(&theme());
+    |                             ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+    |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+   --> crates/tb-config/src/file.rs:71:5
+    |
+ 71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some errors have detailed explanations: E0432, E0599.
+For more information about an error, try `rustc --explain E0432`.
+error: could not compile `tb-config` (test "config_generation_refusals") due to 9 previous errors

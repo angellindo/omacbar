@@ -1,0 +1,199 @@
+python3 -B .scratch/TB-48/contract/xdg_decoy_check.py
+
+$ XDG_STATE_HOME=<decoy> nice -n 19 cargo test -p tb-app --locked --test active_theme_snap --test configurator_generations --test editing_snapshots --test save_flow_script
+
+running 2 tests
+test the_configurator_draws_the_active_catppuccin_latte_theme_of_its_home ... ok
+test the_configurator_draws_the_active_tokyo_night_theme_of_its_home ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s
+
+
+running 5 tests
+test size_limited_editor_saves_once ... ignored, run by the size-limit cases inside their size-limited child
+test the_first_run_keeps_an_absent_generation_before_writing_the_default ... FAILED
+test when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays ... FAILED
+test a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new ... FAILED
+test with_room_for_the_copy_a_size_limited_save_goes_through ... FAILED
+
+failures:
+
+---- the_first_run_keeps_an_absent_generation_before_writing_the_default stdout ----
+
+thread 'the_first_run_keeps_an_absent_generation_before_writing_the_default' (1002223) panicked at crates/tb-app/tests/configurator_generations.rs:242:5:
+assertion `left == right` failed: a new config is private
+  left: 420
+ right: 384
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays stdout ----
+
+thread 'when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays' (1002237) panicked at crates/tb-app/tests/configurator_generations.rs:319:5:
+the save was refused: 
+running 1 test
+test size_limited_editor_saves_once ... 
+size-limited-editor: fsize-soft=65536
+size-limited-editor: fsize-hard=65536
+size-limited-editor: xfsz-ignored=true
+size-limited-editor: opened-profile=true
+size-limited-editor: status-before=editing /tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/target/tmp/configurator_generations/limit_no_room/home/.config/touchbar-customizer/config.toml
+size-limited-editor: edited=true
+size-limited-editor: dirty-before=pending changes in 1 layer(s)
+size-limited-editor: tapped=save
+size-limited-editor: status-after=saved config /tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/target/tmp/configurator_generations/limit_no_room/home/.config/touchbar-customizer/config.toml
+size-limited-editor: dirty-after=no pending changes
+size-limited-editor: layout-bytes=5258
+size-limited-editor: disk-is-editor-layout=true
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.68s
+
+
+
+---- a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new stdout ----
+
+thread 'a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new' (1002221) panicked at crates/tb-app/tests/configurator_generations.rs:262:5:
+assertion `left == right` failed: the saved file keeps the hand-written file's bits
+  left: 420
+ right: 416
+
+---- with_room_for_the_copy_a_size_limited_save_goes_through stdout ----
+
+thread 'with_room_for_the_copy_a_size_limited_save_goes_through' (1002249) panicked at crates/tb-app/tests/configurator_generations.rs:297:5:
+assertion `left == right` failed
+  left: 420
+ right: 384
+
+
+failures:
+    a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new
+    the_first_run_keeps_an_absent_generation_before_writing_the_default
+    when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays
+    with_room_for_the_copy_a_size_limited_save_goes_through
+
+test result: FAILED. 0 passed; 4 failed; 1 ignored; 0 measured; 0 filtered out; finished in 2.08s
+
+$ XDG_STATE_HOME=<decoy> nice -n 19 cargo test -p tb-daemon --locked --test doctor_config --test selected_theme_agreement --test touchbard_cli --test touchbard_config --test touchbard_emit --test touchbard_generations --test touchbard_keys --test touchbard_sim_window --test touchbard_theme --test touchbard_theme_live
+
+running 6 tests
+test an_existing_unreadable_config_is_not_reported_as_a_first_run_default ... ok
+test a_missing_config_validates_first_run_defaults_without_creating_files ... ok
+test domain_issues_reject_a_parsed_config_and_keep_its_values_private ... ok
+test an_explicit_missing_or_malformed_theme_is_failed_instead_of_using_fallback ... ok
+test malformed_config_is_failed_without_echoing_its_source ... ok
+test valid_config_and_active_theme_are_checked_without_exposing_commands ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+
+running 3 tests
+test the_daemon_first_run_under_a_theme_without_red_writes_a_default_it_accepts_on_reload ... ok
+test the_daemon_draws_an_external_theme_token_from_the_same_home_the_doctor_accepts ... ok
+test the_doctor_accepts_the_first_run_default_under_a_theme_without_red ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+
+running 3 tests
+test touchbard_exits_with_an_error_naming_a_bad_stdin_line ... ok
+test touchbard_rejects_an_unknown_argument_with_usage_and_exit_two ... ok
+test touchbard_presents_start_press_and_release_as_three_frames ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+
+running 7 tests
+test a_config_read_failure_keeps_the_layout_and_later_replacement_recovers ... ok
+test atomic_and_in_place_saves_reload_and_invalid_saves_keep_the_last_action ... ok
+test invalid_startup_reports_every_issue_without_overwriting_the_file ... ok
+test malformed_startup_config_is_reported_preserved_and_can_be_replaced ... ok
+test missing_config_is_created_as_the_existing_default ... ok
+test saved_layout_and_key_action_control_the_initial_bar ... ok
+test file_theme_resolves_before_validation_and_source_changes_are_atomic ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.59s
+
+
+running 7 tests
+test a_tap_on_f5_writes_f5_pressed_and_released_to_the_emit_file ... ok
+test an_emit_file_that_cannot_be_made_is_logged_and_the_bar_still_runs ... ok
+test emit_given_twice_is_a_usage_error ... ok
+test emit_without_a_value_is_a_usage_error_that_names_emit ... ok
+test the_emit_file_starts_empty_and_a_touch_that_is_no_tap_writes_nothing ... ok
+test two_taps_write_their_keys_in_tap_order ... ok
+test without_emit_a_tapped_key_is_logged_and_the_bar_still_runs ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.84s
+
+
+running 6 tests
+test an_existing_hand_written_profile_is_drawn_and_left_as_it_was ... ok
+test the_first_generation_survives_a_restart_untouched ... FAILED
+test the_first_run_keeps_an_absent_generation_under_an_absolute_xdg_state_home ... FAILED
+test the_first_run_into_an_existing_empty_config_directory_records_that_it_existed ... FAILED
+test two_daemons_starting_at_once_on_one_profile_keep_exactly_one_generation ... FAILED
+test without_an_absolute_xdg_state_home_the_store_is_under_home ... FAILED
+
+failures:
+
+---- the_first_generation_survives_a_restart_untouched stdout ----
+
+thread 'the_first_generation_survives_a_restart_untouched' (1003394) panicked at crates/tb-daemon/tests/touchbard_generations.rs:158:5:
+assertion `left == right` failed: one generation in /tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/target/tmp/touchbard_generations/restart/state/touchbar-customizer/backups: []
+  left: 0
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- the_first_run_keeps_an_absent_generation_under_an_absolute_xdg_state_home stdout ----
+
+thread 'the_first_run_keeps_an_absent_generation_under_an_absolute_xdg_state_home' (1003413) panicked at crates/tb-daemon/tests/touchbard_generations.rs:179:5:
+assertion `left == right` failed: a new config is private
+  left: 420
+ right: 384
+
+---- the_first_run_into_an_existing_empty_config_directory_records_that_it_existed stdout ----
+
+thread 'the_first_run_into_an_existing_empty_config_directory_records_that_it_existed' (1003412) panicked at crates/tb-daemon/tests/touchbard_generations.rs:158:5:
+assertion `left == right` failed: one generation in /tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/target/tmp/touchbard_generations/first_run_dir_existed/state/touchbar-customizer/backups: []
+  left: 0
+ right: 1
+
+---- two_daemons_starting_at_once_on_one_profile_keep_exactly_one_generation stdout ----
+
+thread 'two_daemons_starting_at_once_on_one_profile_keep_exactly_one_generation' (1003428) panicked at crates/tb-daemon/tests/touchbard_generations.rs:158:5:
+assertion `left == right` failed: one generation in /tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/target/tmp/touchbard_generations/simultaneous/state/touchbar-customizer/backups: []
+  left: 0
+ right: 1
+
+---- without_an_absolute_xdg_state_home_the_store_is_under_home stdout ----
+
+thread 'without_an_absolute_xdg_state_home_the_store_is_under_home' (1003431) panicked at crates/tb-daemon/tests/touchbard_generations.rs:158:5:
+assertion `left == right` failed: one generation in /tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/target/tmp/touchbard_generations/xdg_unset/home/.local/state/touchbar-customizer/backups: []
+  left: 0
+ right: 1
+
+
+failures:
+    the_first_generation_survives_a_restart_untouched
+    the_first_run_into_an_existing_empty_config_directory_records_that_it_existed
+    the_first_run_keeps_an_absent_generation_under_an_absolute_xdg_state_home
+    two_daemons_starting_at_once_on_one_profile_keep_exactly_one_generation
+    without_an_absolute_xdg_state_home_the_store_is_under_home
+
+test result: FAILED. 1 passed; 5 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.92s
+
+   Compiling tb-app v0.1.0 (/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/crates/tb-app)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.62s
+     Running tests/active_theme_snap.rs (target/debug/deps/active_theme_snap-94dd5bebebc338fe)
+     Running tests/configurator_generations.rs (target/debug/deps/configurator_generations-e2d4a219a6109064)
+error: test failed, to rerun pass `-p tb-app --test configurator_generations`
+   Compiling tb-daemon v0.1.0 (/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/crates/tb-daemon)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.89s
+     Running tests/doctor_config.rs (target/debug/deps/doctor_config-ae8d57a5bbdf893b)
+     Running tests/selected_theme_agreement.rs (target/debug/deps/selected_theme_agreement-05fc8058634fda79)
+     Running tests/touchbard_cli.rs (target/debug/deps/touchbard_cli-6d2f350e42bedefc)
+     Running tests/touchbard_config.rs (target/debug/deps/touchbard_config-b5ffbb3544a5f863)
+     Running tests/touchbard_emit.rs (target/debug/deps/touchbard_emit-15332cd1d4af9788)
+     Running tests/touchbard_generations.rs (target/debug/deps/touchbard_generations-baf82dddbddf0cff)
+error: test failed, to rerun pass `-p tb-daemon --test touchbard_generations`
+tests failed in: ['tb-app', 'tb-daemon']

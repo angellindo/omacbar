@@ -1,0 +1,16 @@
+python3 -B -m unittest discover -s scripts/tests -p test_hardware_runbook.py
+
+.......F....
+======================================================================
+FAIL: test_reset_personal_restore_and_key_mode_are_three_things (test_hardware_runbook.HardwareRunbook.test_reset_personal_restore_and_key_mode_are_three_things)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-3285da1/scripts/tests/test_hardware_runbook.py", line 138, in test_reset_personal_restore_and_key_mode_are_three_things
+    self.assertIn("load default buttons", reset, "the configurator action is named")
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'load default buttons' not found in "\n\nnot implemented in tb-46; it is a follow-up ticket (tb-48). preconditions it must meet: it changes\nonly the draft; it shows the preview before anything is saved; it can be cancelled; and before save\nit guarantees a recoverable copy of the current file and goes through tb-43's compare-and-swap save.\n\n" : the configurator action is named
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.011s
+
+FAILED (failures=1)

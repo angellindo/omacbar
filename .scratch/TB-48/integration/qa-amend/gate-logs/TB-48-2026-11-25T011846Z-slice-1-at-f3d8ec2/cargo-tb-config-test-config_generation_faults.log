@@ -1,0 +1,47 @@
+cargo test -p tb-config --locked --test config_generation_faults -- --exact edited_generation_data_is_reported_damaged_and_never_reused a_garbled_manifest_is_never_verified_and_never_reused generation_data_swapped_for_a_symlink_is_damaged_even_with_the_same_bytes a_half_built_temp_generation_is_ignored_and_kept_while_saves_go_on a_complete_generation_whose_save_never_renamed_stays_and_the_next_save_succeeds a_stale_config_temp_from_an_interrupted_save_is_kept_and_skipped simultaneous_writers_through_one_store_get_unique_ids_and_listings_never_see_half_a_generation two_editors_saving_one_version_keep_exactly_one_generation_of_it
+
+
+   Compiling tb-config v0.1.0 (/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/crates/tb-config)
+error[E0432]: unresolved imports `tb_config::Backups`, `tb_config::Generation`, `tb_config::GenerationKind`, `tb_config::Health`
+  --> crates/tb-config/tests/support/generations.rs:15:17
+   |
+15 | use tb_config::{Backups, Generation, GenerationKind, Health};
+   |                 ^^^^^^^  ^^^^^^^^^^  ^^^^^^^^^^^^^^  ^^^^^^ no `Health` in the root
+   |                 |        |           |
+   |                 |        |           no `GenerationKind` in the root
+   |                 |        no `Generation` in the root
+   |                 no `Backups` in the root
+
+error[E0432]: unresolved import `tb_config::Backups`
+  --> crates/tb-config/tests/config_generation_faults.rs:22:17
+   |
+22 | use tb_config::{Backups, ConfigFile, ConfigFileError, Loaded};
+   |                 ^^^^^^^ no `Backups` in the root
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+  --> crates/tb-config/tests/config_generation_faults.rs:28:32
+   |
+28 |     let mut file = ConfigFile::protected(&profile.config, profile.backups());
+   |                                ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+   |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+  --> crates/tb-config/src/file.rs:71:5
+   |
+71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generation_faults.rs:197:44
+    |
+197 |                 let mut file = ConfigFile::protected(&config, Backups::at(&store));
+    |                                            ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+    |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+   --> crates/tb-config/src/file.rs:71:5
+    |
+ 71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some errors have detailed explanations: E0432, E0599.
+For more information about an error, try `rustc --explain E0432`.
+error: could not compile `tb-config` (test "config_generation_faults") due to 4 previous errors

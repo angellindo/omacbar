@@ -1,0 +1,57 @@
+python3 -B -m unittest discover -s scripts/tests -p test_state_isolation_*.py
+
+FFF.F
+======================================================================
+FAIL: test_both_windows_share_a_private_store_and_the_callers_state_is_untouched (test_state_isolation_launcher.LauncherState.test_both_windows_share_a_private_store_and_the_callers_state_is_untouched)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/scripts/tests/test_state_isolation_launcher.py", line 150, in test_both_windows_share_a_private_store_and_the_callers_state_is_untouched
+    self.assertPrivateShared(windows)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/scripts/tests/test_state_isolation_launcher.py", line 141, in assertPrivateShared
+    self.assertTrue(store.resolve().is_relative_to(self.session.resolve()), f"{store} is in the session")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : /tmp/tb-qa-amend-gate.zaLXSL/tmp/tb-launcher-state-pkq9zi7d/caller state/touchbar-customizer/backups is in the session
+
+======================================================================
+FAIL: test_the_launcher_names_the_session_store_not_the_callers (test_state_isolation_launcher.LauncherState.test_the_launcher_names_the_session_store_not_the_callers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/scripts/tests/test_state_isolation_launcher.py", line 170, in test_the_launcher_names_the_session_store_not_the_callers
+    store = self.assertPrivateShared(windows)
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/scripts/tests/test_state_isolation_launcher.py", line 141, in assertPrivateShared
+    self.assertTrue(store.resolve().is_relative_to(self.session.resolve()), f"{store} is in the session")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : /tmp/tb-qa-amend-gate.zaLXSL/tmp/tb-launcher-state-mz98s1l8/caller state/touchbar-customizer/backups is in the session
+
+======================================================================
+FAIL: test_the_session_store_persists_across_a_relaunch (test_state_isolation_launcher.LauncherState.test_the_session_store_persists_across_a_relaunch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/scripts/tests/test_state_isolation_launcher.py", line 164, in test_the_session_store_persists_across_a_relaunch
+    self.assertEqual(self.assertPrivateShared(first), self.assertPrivateShared(second))
+                     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/scripts/tests/test_state_isolation_launcher.py", line 141, in assertPrivateShared
+    self.assertTrue(store.resolve().is_relative_to(self.session.resolve()), f"{store} is in the session")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : /tmp/tb-qa-amend-gate.zaLXSL/tmp/tb-launcher-state-g4n954qq/caller state/touchbar-customizer/backups is in the session
+
+======================================================================
+FAIL: test_every_binary_shares_one_store_inside_the_profile_and_the_callers_state_is_untouched (test_state_isolation_rehearsal.RehearsalState.test_every_binary_shares_one_store_inside_the_profile_and_the_callers_state_is_untouched)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/scripts/tests/test_state_isolation_rehearsal.py", line 121, in test_every_binary_shares_one_store_inside_the_profile_and_the_callers_state_is_untouched
+    self.assertEqual(p.returncode, 0, f"the run reaches every stage by its ordinary route: {p.stdout}{p.stderr}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : the run reaches every stage by its ordinary route: scenario absent-no-parents failed: {'name': 'absent-no-parents', 'edit_shown': False, 'reopen_edited': True, 'restored': True, 'verify': [], 'passed': False}
+scenario absent-with-parents failed: {'name': 'absent-with-parents', 'edit_shown': False, 'reopen_edited': True, 'restored': True, 'verify': [], 'passed': False}
+scenario commented-0640 failed: {'name': 'commented-0640', 'edit_shown': False, 'reopen_edited': True, 'restored': True, 'verify': [], 'reopen_original': True, 'verify_after_reopen': [], 'passed': False}
+scenario invalid failed: {'name': 'invalid', 'edit_shown': False, 'reopen_edited': True, 'restored': True, 'verify': [], 'passed': False}
+scenario symlink failed: {'name': 'symlink', 'edit_shown': True, 'reopen_edited': False, 'restored': True, 'verify': [], 'reopen_original': True, 'verify_after_reopen': [], 'passed': False}
+rehearsal FAILED; profile /tmp/tb-qa-amend-gate.zaLXSL/tmp/tb-rehearsal-f_ypwt82/tmpdir/tb-rehearsal-8qcqo_fe; report /tmp/tb-qa-amend-gate.zaLXSL/tmp/tb-rehearsal-f_ypwt82/report.json
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.788s
+
+FAILED (failures=4)

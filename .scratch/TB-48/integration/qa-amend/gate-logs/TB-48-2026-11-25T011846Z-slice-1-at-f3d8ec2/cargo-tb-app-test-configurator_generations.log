@@ -1,0 +1,71 @@
+cargo test -p tb-app --locked --test configurator_generations -- --exact the_first_run_keeps_an_absent_generation_before_writing_the_default a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new with_room_for_the_copy_a_size_limited_save_goes_through when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays
+
+
+running 4 tests
+test a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new ... FAILED
+test the_first_run_keeps_an_absent_generation_before_writing_the_default ... FAILED
+test when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays ... FAILED
+test with_room_for_the_copy_a_size_limited_save_goes_through ... FAILED
+
+failures:
+
+---- a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new stdout ----
+
+thread 'a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new' (1001733) panicked at crates/tb-app/tests/configurator_generations.rs:262:5:
+assertion `left == right` failed: the saved file keeps the hand-written file's bits
+  left: 420
+ right: 416
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- the_first_run_keeps_an_absent_generation_before_writing_the_default stdout ----
+
+thread 'the_first_run_keeps_an_absent_generation_before_writing_the_default' (1001749) panicked at crates/tb-app/tests/configurator_generations.rs:242:5:
+assertion `left == right` failed: a new config is private
+  left: 420
+ right: 384
+
+---- when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays stdout ----
+
+thread 'when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays' (1001767) panicked at crates/tb-app/tests/configurator_generations.rs:319:5:
+the save was refused: 
+running 1 test
+test size_limited_editor_saves_once ... 
+size-limited-editor: fsize-soft=65536
+size-limited-editor: fsize-hard=65536
+size-limited-editor: xfsz-ignored=true
+size-limited-editor: opened-profile=true
+size-limited-editor: status-before=editing /tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/target/tmp/configurator_generations/limit_no_room/home/.config/touchbar-customizer/config.toml
+size-limited-editor: edited=true
+size-limited-editor: dirty-before=pending changes in 1 layer(s)
+size-limited-editor: tapped=save
+size-limited-editor: status-after=saved config /tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/target/tmp/configurator_generations/limit_no_room/home/.config/touchbar-customizer/config.toml
+size-limited-editor: dirty-after=no pending changes
+size-limited-editor: layout-bytes=5258
+size-limited-editor: disk-is-editor-layout=true
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.40s
+
+
+
+---- with_room_for_the_copy_a_size_limited_save_goes_through stdout ----
+
+thread 'with_room_for_the_copy_a_size_limited_save_goes_through' (1001775) panicked at crates/tb-app/tests/configurator_generations.rs:297:5:
+assertion `left == right` failed
+  left: 420
+ right: 384
+
+
+failures:
+    a_save_from_the_editor_keeps_the_exact_hand_written_file_and_reopening_keeps_nothing_new
+    the_first_run_keeps_an_absent_generation_before_writing_the_default
+    when_the_copy_cannot_be_written_the_save_is_abandoned_and_the_file_stays
+    with_room_for_the_copy_a_size_limited_save_goes_through
+
+test result: FAILED. 0 passed; 4 failed; 0 ignored; 0 measured; 1 filtered out; finished in 3.00s
+
+
+   Compiling tb-app v0.1.0 (/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/crates/tb-app)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 27.84s
+     Running tests/configurator_generations.rs (target/debug/deps/configurator_generations-e2d4a219a6109064)
+error: test failed, to rerun pass `-p tb-app --test configurator_generations`

@@ -1,0 +1,109 @@
+cargo test -p tb-config --locked --test config_generations -- --exact the_first_write_into_a_missing_directory_keeps_an_absent_generation_before_the_default the_first_write_into_an_existing_empty_directory_records_that_the_directory_existed a_save_keeps_the_exact_hand_written_bytes_and_mode_it_replaces_and_keeps_the_file_mode the_store_and_every_generation_are_private_to_the_user a_new_config_file_is_created_private a_resolved_save_and_an_acknowledged_overwrite_keep_generations_and_the_overwrite_backup an_unchanged_save_reuses_the_newest_verified_generation reads_keep_no_generation refused_saves_keep_no_generation_and_leave_the_file saving_over_an_invalid_personal_file_keeps_its_exact_bytes generations_outlive_their_config_file_and_are_never_deleted a_listing_names_only_the_generations_of_that_config creating_the_store_beside_the_theme_hook_raises_no_theme_switch the_store_is_under_an_absolute_xdg_state_home_else_under_home
+
+
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling syn v3.0.9
+   Compiling serde v1.0.229
+   Compiling thiserror v2.0.21
+   Compiling winnow v1.0.5
+   Compiling toml_parser v1.1.5+spec-1.1.0
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling serde_spanned v1.1.3
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_derive v1.0.229
+   Compiling toml_writer v1.2.0+spec-1.1.0
+   Compiling rustix v1.1.6
+   Compiling winnow v0.7.15
+   Compiling toml v0.9.12+spec-1.1.0
+   Compiling linux-raw-sys v0.12.1
+   Compiling bitflags v2.13.2
+   Compiling tb-core v0.1.0 (/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/crates/tb-core)
+   Compiling tb-config v0.1.0 (/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/gate-f3d8ec2/crates/tb-config)
+error[E0432]: unresolved imports `tb_config::Backups`, `tb_config::Generation`, `tb_config::GenerationKind`, `tb_config::Health`
+  --> crates/tb-config/tests/support/generations.rs:15:17
+   |
+15 | use tb_config::{Backups, Generation, GenerationKind, Health};
+   |                 ^^^^^^^  ^^^^^^^^^^  ^^^^^^^^^^^^^^  ^^^^^^ no `Health` in the root
+   |                 |        |           |
+   |                 |        |           no `GenerationKind` in the root
+   |                 |        no `Generation` in the root
+   |                 no `Backups` in the root
+
+error[E0432]: unresolved imports `tb_config::Backups`, `tb_config::Reason`
+  --> crates/tb-config/tests/config_generations.rs:31:30
+   |
+31 | use tb_config::{ActiveTheme, Backups, ConfigFile, ConfigFileError, Loaded, Reason};
+   |                              ^^^^^^^ no `Backups` in the root              ^^^^^^ no `Reason` in the root
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+  --> crates/tb-config/tests/config_generations.rs:38:17
+   |
+38 |     ConfigFile::protected(&profile.config, profile.backups())
+   |                 ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+   |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+  --> crates/tb-config/src/file.rs:71:5
+   |
+71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `last_generation` found for struct `ConfigFile` in the current scope
+  --> crates/tb-config/tests/config_generations.rs:74:21
+   |
+74 |     assert_eq!(file.last_generation().map(|id| id.to_string()), Some(gens[0].id.to_string()));
+   |                     ^^^^^^^^^^^^^^^ method not found in `ConfigFile`
+
+error[E0599]: no method named `last_generation` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generations.rs:113:21
+    |
+113 |     assert_eq!(file.last_generation().map(|id| id.to_string()), Some(kept.id.to_string()));
+    |                     ^^^^^^^^^^^^^^^ method not found in `ConfigFile`
+
+error[E0599]: no method named `last_generation` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generations.rs:181:21
+    |
+181 |     assert_eq!(file.last_generation().map(|id| id.to_string()), Some(gens[0].id.to_string()));
+    |                     ^^^^^^^^^^^^^^^ method not found in `ConfigFile`
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generations.rs:194:36
+    |
+194 |     let mut rejected = ConfigFile::protected(&invalid.config, Backups::at(&p.store));
+    |                                    ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+    |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+   --> crates/tb-config/src/file.rs:71:5
+    |
+ 71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generations.rs:274:34
+    |
+274 |     let mut theirs = ConfigFile::protected(&other, p.backups());
+    |                                  ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+    |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+   --> crates/tb-config/src/file.rs:71:5
+    |
+ 71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no associated function or constant named `protected` found for struct `ConfigFile` in the current scope
+   --> crates/tb-config/tests/config_generations.rs:297:32
+    |
+297 |     let mut file = ConfigFile::protected(&p.config, Backups::at(&store));
+    |                                ^^^^^^^^^ associated function or constant not found in `ConfigFile`
+    |
+note: if you're trying to build a new `ConfigFile`, consider using `ConfigFile::new` which returns `ConfigFile`
+   --> crates/tb-config/src/file.rs:71:5
+    |
+ 71 |     pub fn new(path: impl Into<PathBuf>) -> Self {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some errors have detailed explanations: E0432, E0599.
+For more information about an error, try `rustc --explain E0432`.
+error: could not compile `tb-config` (test "config_generations") due to 9 previous errors

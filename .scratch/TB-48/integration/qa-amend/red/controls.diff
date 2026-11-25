@@ -1,0 +1,71 @@
+== control ctl-xdg-leak
+--- base-b0de64b/scripts/rehearsal_run.py	2026-11-24 19:55:56.000000000 -0500
++++ ctl-xdg-leak/scripts/rehearsal_run.py	2026-11-24 20:13:25.230050240 -0500
+@@ -88,7 +88,7 @@
+         self.root, self.home = root, root / "home"
+         self.snaps, self.frames = self.home / "rehearsal-snaps", self.home / "sim-frames"
+         self.theme = theme
+-        self.env = {k: v for k, v in os.environ.items() if not k.startswith("XDG_") or k == "XDG_RUNTIME_DIR"}
++        self.env = dict(os.environ)  # CONTROL: hands the caller XDG_* down
+         self.env.pop("TB_SAVE_RECEIPT", None)
+         self.env["HOME"] = str(self.home)
+         self.report = {"kind": "run", "profile": str(root), "home": str(self.home), "scenarios": [],
+== control ctl-no-daemon
+--- base-b0de64b/scripts/rehearsal_run.py	2026-11-24 19:55:56.000000000 -0500
++++ ctl-no-daemon/scripts/rehearsal_run.py	2026-11-24 20:13:25.292998829 -0500
+@@ -261,7 +261,7 @@
+                             ("commented-0640", "Mine"), ("invalid", None), ("symlink", "Linked")):
+             self.prepare(step)
+             self.scenario(step, label)
+-        self.simulator()
++        pass  # CONTROL: the simulator stage never starts the daemon
+         config = self.home / CONFIG_REL
+         self.own(theme, lambda b: b == fixture)
+         self.own(self.root / "linked/real.toml", lambda b: b == LINKED)
+== control ctl-cleanup-gens2
+--- base-b0de64b/scripts/rehearsal_restore.py	2026-11-24 19:55:56.000000000 -0500
++++ ctl-cleanup-gens2/scripts/rehearsal_restore.py	2026-11-24 20:13:45.908424568 -0500
+@@ -150,6 +150,7 @@
+             continue
+         _empty_store(Path(store["dir"]), store["files"], kept)
+         _rmdir(Path(store["dir"]), removed, kept)
++    import shutil; shutil.rmtree(data["generation_store"], ignore_errors=True)  # CONTROL
+     for d in sorted(data.get("dirs", []), key=len, reverse=True):
+         _rmdir(Path(d), removed, kept)
+     return removed, kept
+== control ctl-cleanup-changed
+--- base-b0de64b/scripts/rehearsal_restore.py	2026-11-24 19:55:56.000000000 -0500
++++ ctl-cleanup-changed/scripts/rehearsal_restore.py	2026-11-24 20:13:52.265136204 -0500
+@@ -168,7 +168,7 @@
+         now = lstat_state(path, fd, path.name)
+         if now["type"] == "absent":
+             return
+-        if now == want:
++        if now["type"] == "file":  # CONTROL: removes changed own files too
+             os.unlink(path.name, dir_fd=fd)
+             removed.append(str(path))
+         else:
+== control ctl-accept-link-save
+--- base-b0de64b/scripts/rehearsal_run.py	2026-11-24 19:55:56.000000000 -0500
++++ ctl-accept-link-save/scripts/rehearsal_run.py	2026-11-24 20:13:46.136848381 -0500
+@@ -167,7 +167,7 @@
+             rec["save_refused"] = any(line.startswith("not saved") and "symbolic link" in line
+                                       for line in shown.splitlines())
+             rec["receipt_absent"] = not os.path.lexists(receipt)
+-            if rc != 0 or not rec["save_refused"] or not rec["receipt_absent"]:
++            if rc != 0:  # CONTROL: any save over the link passes
+                 raise Refused(f"scenario {name}: expected a symbolic-link refusal with no receipt; {kept}")
+             self.verify_original(rec, manifest, original_label)
+             return
+== control ctl-adopt-target
+--- base-b0de64b/scripts/rehearsal_run.py	2026-11-24 19:55:56.000000000 -0500
++++ ctl-adopt-target/scripts/rehearsal_run.py	2026-11-24 20:13:46.196330976 -0500
+@@ -221,7 +221,7 @@
+                "frames": sum(self.own(f, lambda b: b.startswith(b"\x89PNG")) for f in sorted(self.frames.glob("*.png")))
+                if self.frames.is_dir() else 0}
+         self.report["simulator"] = rec
+-        profile.settle(manifest, [], [], sha256(SIM), expectation(captured["target_state"]))
++        profile.settle(manifest, [], [], sha256(SIM), expectation(profile.target_state(captured["target"])))  # CONTROL
+         rehearsal_restore.restore(manifest)
+         self.verify_original(rec, manifest, "Linked")
+         rec["restored_link"] = True

@@ -1,0 +1,180 @@
+== test_rehearsal*.py tree=/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1 2026-11-25T01:14:02Z
+test_baseline_records_the_listed_items_read_only_into_a_private_dir (test_rehearsal_baseline.Baseline.test_baseline_records_the_listed_items_read_only_into_a_private_dir) ... ok
+test_baseline_refuses_an_out_dir_inside_the_repo (test_rehearsal_baseline.Baseline.test_baseline_refuses_an_out_dir_inside_the_repo) ... ok
+test_compare_reports_a_changed_usb_configuration_and_a_changed_file (test_rehearsal_baseline.Baseline.test_compare_reports_a_changed_usb_configuration_and_a_changed_file) ... ok
+test_compare_sees_the_service_manifest_content_and_metadata_and_a_preserved_copy_put_back (test_rehearsal_baseline.Baseline.test_compare_sees_the_service_manifest_content_and_metadata_and_a_preserved_copy_put_back)
+Private test data only: a readable fixture manifest, its 2.0-style preserved copy ... ok
+test_root_only_items_are_left_for_the_human (test_rehearsal_baseline.Baseline.test_root_only_items_are_left_for_the_human) ... ok
+test_a_symlink_swapped_in_for_an_own_artifact_is_kept_with_its_target (test_rehearsal_conflicts.Cleanup.test_a_symlink_swapped_in_for_an_own_artifact_is_kept_with_its_target) ... ok
+test_an_artifact_that_does_not_match_its_expected_hash_is_never_owned (test_rehearsal_conflicts.Cleanup.test_an_artifact_that_does_not_match_its_expected_hash_is_never_owned) ... ok
+test_cleanup_after_a_conflict_keeps_the_store (test_rehearsal_conflicts.Cleanup.test_cleanup_after_a_conflict_keeps_the_store) ... ok
+test_cleanup_refuses_while_a_recorded_process_is_alive (test_rehearsal_conflicts.Cleanup.test_cleanup_refuses_while_a_recorded_process_is_alive) ... ok
+test_cleanup_removes_only_unchanged_own_artifacts (test_rehearsal_conflicts.Cleanup.test_cleanup_removes_only_unchanged_own_artifacts) ... ok
+test_a_parent_swapped_for_a_symlink_is_never_written_through (test_rehearsal_conflicts.Conflicts.test_a_parent_swapped_for_a_symlink_is_never_written_through) ... ok
+test_a_restore_waits_for_a_locked_editor_and_then_keeps_its_change (test_rehearsal_conflicts.Conflicts.test_a_restore_waits_for_a_locked_editor_and_then_keeps_its_change) ... ok
+test_a_symlink_swapped_in_for_the_config_is_never_followed (test_rehearsal_conflicts.Conflicts.test_a_symlink_swapped_in_for_the_config_is_never_followed) ... ok
+test_an_external_edit_after_the_test_is_a_conflict_that_keeps_both_versions (test_rehearsal_conflicts.Conflicts.test_an_external_edit_after_the_test_is_a_conflict_that_keeps_both_versions) ... ok
+test_a_failed_write_keeps_the_current_file_and_a_recoverable_original (test_rehearsal_conflicts.Failures.test_a_failed_write_keeps_the_current_file_and_a_recoverable_original) ... ok
+test_an_interrupt_during_restore_keeps_a_whole_file_and_the_store (test_rehearsal_conflicts.Failures.test_an_interrupt_during_restore_keeps_a_whole_file_and_the_store) ... ok
+test_an_expected_absence_is_compared_like_any_other_state (test_rehearsal_expectation.AbsentExpectation.test_an_expected_absence_is_compared_like_any_other_state) ... ok
+test_a_settle_without_an_expectation_authorizes_nothing (test_rehearsal_expectation.Expectation.test_a_settle_without_an_expectation_authorizes_nothing) ... ok
+test_a_wrong_kind_or_a_malformed_expectation_is_refused (test_rehearsal_expectation.Expectation.test_a_wrong_kind_or_a_malformed_expectation_is_refused) ... ok
+test_an_edit_landing_between_the_save_and_settle_is_never_adopted (test_rehearsal_expectation.Expectation.test_an_edit_landing_between_the_save_and_settle_is_never_adopted) ... ok
+test_the_expected_save_settles_and_restores_the_original (test_rehearsal_expectation.Expectation.test_the_expected_save_settles_and_restores_the_original) ... ok
+test_a_captured_link_needs_an_expectation_for_its_target (test_rehearsal_expectation.TargetExpectation.test_a_captured_link_needs_an_expectation_for_its_target) ... ok
+test_a_target_edited_before_settle_is_never_adopted (test_rehearsal_expectation.TargetExpectation.test_a_target_edited_before_settle_is_never_adopted) ... ok
+test_a_write_through_the_link_settles_with_both_expectations (test_rehearsal_expectation.TargetExpectation.test_a_write_through_the_link_settles_with_both_expectations) ... ok
+test_a_parent_swapped_for_a_symlink_is_never_walked_by_cleanup (test_rehearsal_integrity.CleanupConfinement.test_a_parent_swapped_for_a_symlink_is_never_walked_by_cleanup) ... ok
+test_a_store_swapped_for_a_symlink_is_never_emptied_through_it (test_rehearsal_integrity.CleanupConfinement.test_a_store_swapped_for_a_symlink_is_never_emptied_through_it) ... ok
+test_cleanup_changes_nothing_but_the_own_unchanged_artifacts (test_rehearsal_integrity.CleanupConfinement.test_cleanup_changes_nothing_but_the_own_unchanged_artifacts) ... ok
+test_an_edit_of_the_link_target_while_it_is_being_prepared_is_kept (test_rehearsal_integrity.EditDuringPreparation.test_an_edit_of_the_link_target_while_it_is_being_prepared_is_kept) ... ok
+test_an_edit_while_the_original_is_being_prepared_is_kept (test_rehearsal_integrity.EditDuringPreparation.test_an_edit_while_the_original_is_being_prepared_is_kept) ... ok
+test_a_store_inside_the_symlink_target_directory_is_refused (test_rehearsal_profile.RefusedBeforeAnyChange.test_a_store_inside_the_symlink_target_directory_is_refused) ... ok
+test_a_store_inside_the_tree_being_replaced_is_refused (test_rehearsal_profile.RefusedBeforeAnyChange.test_a_store_inside_the_tree_being_replaced_is_refused) ... ok
+test_an_unreadable_config_aborts_capture_with_nothing_modified (test_rehearsal_profile.RefusedBeforeAnyChange.test_an_unreadable_config_aborts_capture_with_nothing_modified) ... ok
+test_the_caller_home_the_session_and_traversals_into_them_are_refused (test_rehearsal_profile.RefusedBeforeAnyChange.test_the_caller_home_the_session_and_traversals_into_them_are_refused) ... ok
+test_a_commented_file_with_mode_0640_comes_back_byte_for_byte (test_rehearsal_profile.RestoreScenarios.test_a_commented_file_with_mode_0640_comes_back_byte_for_byte) ... ok
+test_a_symlinked_config_gets_its_link_text_and_target_back (test_rehearsal_profile.RestoreScenarios.test_a_symlinked_config_gets_its_link_text_and_target_back) ... ok
+test_an_absent_config_keeps_existing_parents_and_unrelated_files (test_rehearsal_profile.RestoreScenarios.test_an_absent_config_keeps_existing_parents_and_unrelated_files) ... ok
+test_an_absent_config_with_absent_parents_leaves_no_trace_but_the_home (test_rehearsal_profile.RestoreScenarios.test_an_absent_config_with_absent_parents_leaves_no_trace_but_the_home) ... ok
+test_an_invalid_file_gets_its_exact_bytes_and_mode_back (test_rehearsal_profile.RestoreScenarios.test_an_invalid_file_gets_its_exact_bytes_and_mode_back) ... ok
+test_an_unknown_file_in_a_parent_the_test_created_survives_restore (test_rehearsal_profile.RestoreScenarios.test_an_unknown_file_in_a_parent_the_test_created_survives_restore) ... ok
+test_verify_fails_before_restore_and_on_theme_drift (test_rehearsal_profile.RestoreScenarios.test_verify_fails_before_restore_and_on_theme_drift) ... ok
+test_verify_sees_a_default_written_over_a_restored_absence (test_rehearsal_profile.RestoreScenarios.test_verify_sees_a_default_written_over_a_restored_absence) ... ok
+test_a_failed_reopen_is_never_settled_or_restored (test_rehearsal_run.Expectations.test_a_failed_reopen_is_never_settled_or_restored) ... ok
+test_a_failed_save_is_never_settled_or_restored (test_rehearsal_run.Expectations.test_a_failed_save_is_never_settled_or_restored) ... ok
+test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own (test_rehearsal_run.Expectations.test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own) ... FAIL
+test_an_edit_landing_after_the_save_is_never_restored_over (test_rehearsal_run.Expectations.test_an_edit_landing_after_the_save_is_never_restored_over) ... ok
+test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over (test_rehearsal_run.Expectations.test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over) ... FAIL
+test_a_binary_that_touches_the_persistent_session_fails_the_run (test_rehearsal_run.Run.test_a_binary_that_touches_the_persistent_session_fails_the_run) ... ok
+test_a_temp_dir_inside_the_caller_home_still_gets_a_fresh_private_profile (test_rehearsal_run.Run.test_a_temp_dir_inside_the_caller_home_still_gets_a_fresh_private_profile) ... ok
+test_run_isolates_every_binary_in_a_fresh_private_profile (test_rehearsal_run.Run.test_run_isolates_every_binary_in_a_fresh_private_profile) ... ok
+test_run_refuses_a_home_that_is_not_a_new_private_one (test_rehearsal_run.Run.test_run_refuses_a_home_that_is_not_a_new_private_one) ... ok
+test_the_run_report_is_what_cleanup_takes (test_rehearsal_run.Run.test_the_run_report_is_what_cleanup_takes) ... ok
+test_a_failed_reopen_is_never_settled_or_restored (test_rehearsal_run.SaveReceipt.test_a_failed_reopen_is_never_settled_or_restored) ... ok
+test_a_failed_save_is_never_settled_or_restored (test_rehearsal_run.SaveReceipt.test_a_failed_save_is_never_settled_or_restored) ... ok
+test_a_link_refused_for_another_reason_fails_the_run_and_keeps_the_link (test_rehearsal_run.SaveReceipt.test_a_link_refused_for_another_reason_fails_the_run_and_keeps_the_link) ... ok
+test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own (test_rehearsal_run.SaveReceipt.test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own) ... FAIL
+test_a_save_that_replaces_the_link_instead_of_refusing_fails_the_run (test_rehearsal_run.SaveReceipt.test_a_save_that_replaces_the_link_instead_of_refusing_fails_the_run) ... FAIL
+test_a_save_with_an_invalid_receipt_is_never_settled_or_restored (test_rehearsal_run.SaveReceipt.test_a_save_with_an_invalid_receipt_is_never_settled_or_restored) ... ok
+test_a_save_without_a_receipt_of_its_own_is_never_settled_or_restored (test_rehearsal_run.SaveReceipt.test_a_save_without_a_receipt_of_its_own_is_never_settled_or_restored) ... ok
+test_a_second_editor_keeping_the_label_keeps_its_design_and_the_personal_copy (test_rehearsal_run.SaveReceipt.test_a_second_editor_keeping_the_label_keeps_its_design_and_the_personal_copy) ... ok
+test_a_symlink_refusal_of_a_regular_file_save_fails_the_run (test_rehearsal_run.SaveReceipt.test_a_symlink_refusal_of_a_regular_file_save_fails_the_run) ... ok
+test_an_edit_landing_after_the_save_is_never_restored_over (test_rehearsal_run.SaveReceipt.test_an_edit_landing_after_the_save_is_never_restored_over) ... ok
+test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over (test_rehearsal_run.SaveReceipt.test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over) ... FAIL
+
+======================================================================
+FAIL: test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own (test_rehearsal_run.Expectations.test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_rehearsal_run.py", line 355, in test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own
+    self.assertEqual(p.returncode, 0, f"a nominal run with faithful binaries passes: {p.stdout}{p.stderr}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : a nominal run with faithful binaries passes: stopped: scenario symlink: missing or invalid save receipt: expected a regular file, found absent; nothing settled or restored; current bytes kept, original in /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-n_xst49k/tmpdir/tb-rehearsal-dlbg95sv/stores/symlink
+scenario symlink failed: {'name': 'symlink', 'passed': False, 'save_exit': 0, 'edited_label_shown': True}
+simulator stage failed: {}
+rehearsal FAILED; profile /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-n_xst49k/tmpdir/tb-rehearsal-dlbg95sv; report /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-n_xst49k/report.json
+
+
+======================================================================
+FAIL: test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over (test_rehearsal_run.Expectations.test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_rehearsal_run.py", line 440, in test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over
+    hit = self.assertInjectionSurvives("target")
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_rehearsal_run.py", line 417, in assertInjectionSurvives
+    self.assertFalse(token.exists(), f"the {kind} injection happened")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false : the target injection happened
+
+======================================================================
+FAIL: test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own (test_rehearsal_run.SaveReceipt.test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_rehearsal_run.py", line 355, in test_a_nominal_run_settles_with_the_savers_expectation_and_cleans_up_only_its_own
+    self.assertEqual(p.returncode, 0, f"a nominal run with faithful binaries passes: {p.stdout}{p.stderr}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : a nominal run with faithful binaries passes: stopped: scenario symlink: missing or invalid save receipt: expected a regular file, found absent; nothing settled or restored; current bytes kept, original in /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-jeqwqxnf/tmpdir/tb-rehearsal-m81kxax9/stores/symlink
+scenario symlink failed: {'name': 'symlink', 'passed': False, 'save_exit': 0, 'edited_label_shown': True}
+simulator stage failed: {}
+rehearsal FAILED; profile /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-jeqwqxnf/tmpdir/tb-rehearsal-m81kxax9; report /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-jeqwqxnf/report.json
+
+
+======================================================================
+FAIL: test_a_save_that_replaces_the_link_instead_of_refusing_fails_the_run (test_rehearsal_run.SaveReceipt.test_a_save_that_replaces_the_link_instead_of_refusing_fails_the_run)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_rehearsal_run.py", line 481, in test_a_save_that_replaces_the_link_instead_of_refusing_fails_the_run
+    self.assertInjectionSurvives("link-saved")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_rehearsal_run.py", line 421, in assertInjectionSurvives
+    self.assertNotEqual(p.returncode, 0, f"the run fails on {kind}: {p.stdout}{p.stderr}")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 == 0 : the run fails on link-saved: rehearsal passed; profile /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-u8n6hgrx/tmpdir/tb-rehearsal-914i94wa; report /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-u8n6hgrx/report.json
+
+
+======================================================================
+FAIL: test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over (test_rehearsal_run.SaveReceipt.test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_rehearsal_run.py", line 440, in test_an_edit_of_the_old_link_target_after_the_save_is_never_restored_over
+    hit = self.assertInjectionSurvives("target")
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_rehearsal_run.py", line 417, in assertInjectionSurvives
+    self.assertFalse(token.exists(), f"the {kind} injection happened")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false : the target injection happened
+
+----------------------------------------------------------------------
+Ran 62 tests in 23.923s
+
+FAILED (failures=5)
+== rc=1
+== test_hardware_runbook.py tree=/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1 2026-11-25T01:14:26Z
+test_b_to_a_puts_back_the_preserved_service_manifest_with_its_metadata (test_hardware_runbook.HardwareRunbook.test_b_to_a_puts_back_the_preserved_service_manifest_with_its_metadata) ... ok
+test_baselines_a_and_b_are_separate_and_re_recorded (test_hardware_runbook.HardwareRunbook.test_baselines_a_and_b_are_separate_and_re_recorded) ... ok
+test_every_stage_names_the_seven_fields_with_no_empty_cell (test_hardware_runbook.HardwareRunbook.test_every_stage_names_the_seven_fields_with_no_empty_cell) ... ok
+test_linked_from_the_checklist_glossary_and_summarized_for_the_user (test_hardware_runbook.HardwareRunbook.test_linked_from_the_checklist_glossary_and_summarized_for_the_user) ... ok
+test_physical_facts_are_cited_and_nothing_private_is_inlined (test_hardware_runbook.HardwareRunbook.test_physical_facts_are_cited_and_nothing_private_is_inlined) ... ok
+test_physical_stages_are_owned_by_the_human (test_hardware_runbook.HardwareRunbook.test_physical_stages_are_owned_by_the_human) ... ok
+test_research_0001_no_longer_says_both_drivers_choose_config_2_at_enumeration (test_hardware_runbook.HardwareRunbook.test_research_0001_no_longer_says_both_drivers_choose_config_2_at_enumeration) ... ok
+test_reset_personal_restore_and_key_mode_are_three_things (test_hardware_runbook.HardwareRunbook.test_reset_personal_restore_and_key_mode_are_three_things) ... FAIL
+test_the_driver_compile_experiment_is_pinned_and_reproducible_from_a_checkout (test_hardware_runbook.HardwareRunbook.test_the_driver_compile_experiment_is_pinned_and_reproducible_from_a_checkout) ... ok
+test_the_limits_of_the_evidence_are_stated (test_hardware_runbook.HardwareRunbook.test_the_limits_of_the_evidence_are_stated) ... ok
+test_the_removal_stage_lists_the_manifest_change_in_its_changes_and_evidence (test_hardware_runbook.HardwareRunbook.test_the_removal_stage_lists_the_manifest_change_in_its_changes_and_evidence) ... ok
+test_unresearched_driver_steps_are_no_go_blanks (test_hardware_runbook.HardwareRunbook.test_unresearched_driver_steps_are_no_go_blanks) ... ok
+
+======================================================================
+FAIL: test_reset_personal_restore_and_key_mode_are_three_things (test_hardware_runbook.HardwareRunbook.test_reset_personal_restore_and_key_mode_are_three_things)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_hardware_runbook.py", line 138, in test_reset_personal_restore_and_key_mode_are_three_things
+    self.assertIn("load default buttons", reset, "the configurator action is named")
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'load default buttons' not found in "\n\nnot implemented in tb-46; it is a follow-up ticket (tb-48). preconditions it must meet: it changes\nonly the draft; it shows the preview before anything is saved; it can be cancelled; and before save\nit guarantees a recoverable copy of the current file and goes through tb-43's compare-and-swap save.\n\n" : the configurator action is named
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.011s
+
+FAILED (failures=1)
+== rc=1
+== test_state_isolation_*.py tree=/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1 2026-11-25T01:14:26Z
+test_every_binary_shares_one_store_inside_the_profile_and_the_callers_state_is_untouched (test_state_isolation_rehearsal.RehearsalState.test_every_binary_shares_one_store_inside_the_profile_and_the_callers_state_is_untouched) ... FAIL
+
+======================================================================
+FAIL: test_every_binary_shares_one_store_inside_the_profile_and_the_callers_state_is_untouched (test_state_isolation_rehearsal.RehearsalState.test_every_binary_shares_one_store_inside_the_profile_and_the_callers_state_is_untouched)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/-home-angellindo-Documents-proyectos-touchbar-customizer/99a8f3c4-454e-4f59-ac6c-96014fb377bf/scratchpad/base-3285da1/scripts/tests/test_state_isolation_rehearsal.py", line 121, in test_every_binary_shares_one_store_inside_the_profile_and_the_callers_state_is_untouched
+    self.assertEqual(p.returncode, 0, f"the run reaches every stage by its ordinary route: {p.stdout}{p.stderr}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : the run reaches every stage by its ordinary route: stopped: scenario symlink: missing or invalid save receipt: expected a regular file, found absent; nothing settled or restored; current bytes kept, original in /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-r5oezgfc/tmpdir/tb-rehearsal-ktdf3g2n/stores/symlink
+scenario symlink failed: {'name': 'symlink', 'passed': False, 'save_exit': 0, 'edited_label_shown': True}
+simulator stage failed: {}
+rehearsal FAILED; profile /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-r5oezgfc/tmpdir/tb-rehearsal-ktdf3g2n; report /tmp/tb-qa-amend-home.F2jGr1/tmp/tb-rehearsal-r5oezgfc/report.json
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.514s
+
+FAILED (failures=1)
+== rc=1
